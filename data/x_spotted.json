@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "post_id": "2128584462980260275",
+  "url": "https://x.com/higgsfield/status/2128584462980260275",
+  "author": "@higgsfield",
+  "author_evidence": "https://higgsfield.ai/s/general-higgsfield-IdlJnW",
+  "tool": "Higgsfield",
+  "type": "promo_time_limited",
+  "offer": "Up to 100% cashback in credits on Seedance 2.5 (spend by end of year); up to 70% off plans back",
+  "discount_pct": 70,
+  "comment_keyword": null,
+  "posted_at": "2026-12-03T20:17:37.000Z",
+  "deadline": "2026-12-31T23:59:00-06:00",
+  "deadline_basis": "post says spend credits by the end of the year",
+  "metrics": {
+   "like_count": 952,
+   "reply_count": 87,
+   "retweet_count": 290,
+   "impression_count": 926829
+  },
+  "status": "unverified",
+  "first_seen": "2026-12-04"
+ }
+]
