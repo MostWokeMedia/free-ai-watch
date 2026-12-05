@@ -1,5 +1,27 @@
 [
  {
+  "post_id": "2128973830400233791",
+  "url": "https://x.com/OpenRouter/status/2128973830400233791",
+  "author": "@OpenRouter",
+  "author_evidence": "https://openrouter.ai",
+  "tool": "OpenRouter",
+  "type": "promo_time_limited",
+  "offer": "FLUX 3.1 Image from @bfl_ai is live on OpenRouter, and 50% off until December 17",
+  "discount_pct": 50,
+  "comment_keyword": null,
+  "posted_at": "2026-12-04T22:04:50.000Z",
+  "deadline": "2026-12-17T23:59:00Z",
+  "deadline_basis": "until December 17",
+  "metrics": {
+   "like_count": 47,
+   "reply_count": 10,
+   "retweet_count": 5,
+   "impression_count": 6077
+  },
+  "status": "unverified",
+  "first_seen": "2026-12-05"
+ },
+ {
   "post_id": "2128584462980260275",
   "url": "https://x.com/higgsfield/status/2128584462980260275",
   "author": "@higgsfield",
