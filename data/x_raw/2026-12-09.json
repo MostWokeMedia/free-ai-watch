@@ -1,0 +1,948 @@
+{
+ "fetched_at": "2026-12-09T12:06:07.967Z",
+ "results": [
+  {
+   "name": "official_time_limited",
+   "response": {
+    "data": [
+     {
+      "author_id": "366289783",
+      "created_at": "2026-12-04T22:30:01.000Z",
+      "edit_history_tweet_ids": [
+       "2128980167720570880"
+      ],
+      "id": "2128980167720570880",
+      "lang": "en",
+      "note_tweet": {
+       "entities": {
+        "mentions": [
+         {
+          "end": 161,
+          "id": "19888273",
+          "start": 154,
+          "username": "pirroh"
+         }
+        ],
+        "urls": [
+         {
+          "display_url": "docs.replit.com/chat/model-sel…",
+          "end": 477,
+          "expanded_url": "http://docs.replit.com/chat/model-selector",
+          "start": 454,
+          "url": "https://t.co/c3gheuum91"
+         },
+         {
+          "display_url": "replit.com/blog/build-wit…",
+          "end": 723,
+          "expanded_url": "http://replit.com/blog/build-with-private-data-using-tunnels",
+          "start": 700,
+          "url": "https://t.co/hG9AbVTYI6"
+         },
+         {
+          "display_url": "replit.com/partners/micro…",
+          "end": 958,
+          "expanded_url": "http://replit.com/partners/microsoft",
+          "start": 935,
+          "url": "https://t.co/fVSUohI3eg"
+         },
+         {
+          "display_url": "youtu.be/r2vD1795JYI",
+          "end": 1148,
+          "expanded_url": "http://youtu.be/r2vD1795JYI",
+          "start": 1125,
+          "url": "https://t.co/dSReroTygZ"
+         }
+        ]
+       },
+       "text": "This Week in Replit\n\n1) Gemini 4 Neon is on Replit. Google's newest Gemini model is built for long, complex software work. Our president Michele Catasta (@pirroh) defaulted everyone at Replit to Neon this week: \"nothing else has earned unanimous trust across the whole company in just two weeks.\" Core and Pro builders can pick it in Max Mode, and you can bring it into the apps you build with Replit AI Integrations. No separate account or API keys.\n\n→ https://t.co/c3gheuum91\n\n2) Securely link Replit and its connectors to your private network. Meet Tunnels (early preview). Work with private APIs and databases behind your firewall, without opening public inbound access. For Enterprise teams.\n\n→ https://t.co/hG9AbVTYI6\n\n3) Less context switching. More building. Replit is now in Microsoft 365 Copilot and Copilot Cowork. With a connected Replit account, you can describe, improve, and publish apps in the flow of conversation.\n\n→ https://t.co/fVSUohI3eg\n\nFull replay of today's show, with Roger Emmer on how he built FenceOS on Replit to run his fence company, and turned it into software 30+ fence contractors now use: https://t.co/dSReroTygZ"
+      },
+      "public_metrics": {
+       "bookmark_count": 7,
+       "impression_count": 8465,
+       "like_count": 34,
+       "quote_count": 5,
+       "reply_count": 6,
+       "retweet_count": 4
+      },
+      "text": "This Week in Replit\n\n1) Gemini 4 Neon is on Replit. Google's newest Gemini model is built for long, complex software work. Our president Michele Catasta (@pirroh) defaulted everyone at Replit to Neon this week: \"nothing else has earned unanimous trust across the whole company in https://t.co/QJ6iLvhZ5W",
+      "url": "https://x.com/Replit/status/2128980167720570880"
+     },
+     {
+      "author_id": "1681349314797240320",
+      "created_at": "2026-12-04T22:04:50.000Z",
+      "edit_history_tweet_ids": [
+       "2128973830400233791"
+      ],
+      "id": "2128973830400233791",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 12,
+       "impression_count": 9804,
+       "like_count": 84,
+       "quote_count": 3,
+       "reply_count": 15,
+       "retweet_count": 8
+      },
+      "text": "FLUX 3.1 Image from @bfl_ai is live on OpenRouter, and 50% off until December 17\n\nBlazing fast text-to-image, plus editing and composing from up to 10 reference images, 1K to 4K. Use the quality parameter to pick a mode: low for fast, high for quality. https://t.co/tlma9ftujv",
+      "url": "https://x.com/OpenRouter/status/2128973830400233791"
+     },
+     {
+      "author_id": "1587447284920619009",
+      "created_at": "2026-12-01T00:30:06.000Z",
+      "edit_history_tweet_ids": [
+       "2127560836512145517"
+      ],
+      "id": "2127560836512145517",
+      "lang": "en",
+      "note_tweet": {
+       "text": "Holiday Blueprints are back ✨\n\nCelebrate the season your way with greeting cards, invites, festive GIFs, photo backdrops and New Year's Blueprints, all ready to personalise with photos of you, your family or your pets.\n\nThey're only here for a limited time and exclusively on mobile, so give them a go now in the Leo app - available on the App Store and Google Play 🎊"
+      },
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 1599,
+       "like_count": 10,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Holiday Blueprints are back ✨\n\nCelebrate the season your way with greeting cards, invites, festive GIFs, photo backdrops and New Year's Blueprints, all ready to personalise with photos of you, your family or your pets.\n\nThey're only here for a limited time and exclusively on https://t.co/aex8QLtDr5",
+      "url": "https://x.com/LeonardoAi/status/2127560836512145517"
+     },
+     {
+      "author_id": "1519705236713189377",
+      "created_at": "2026-12-01T00:15:03.000Z",
+      "edit_history_tweet_ids": [
+       "2127557050091675825"
+      ],
+      "id": "2127557050091675825",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 3,
+       "impression_count": 19585,
+       "like_count": 29,
+       "quote_count": 2,
+       "reply_count": 27,
+       "retweet_count": 2
+      },
+      "text": "Our biggest sale of the year just got a little longer! Last chance for 30% off annual plans. https://t.co/BPY09mh0jx",
+      "url": "https://x.com/suno/status/2127557050091675825"
+     },
+     {
+      "author_id": "2279695508",
+      "created_at": "2026-11-30T21:55:14.000Z",
+      "edit_history_tweet_ids": [
+       "2127521865266557239"
+      ],
+      "id": "2127521865266557239",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 6,
+       "impression_count": 4216,
+       "like_count": 37,
+       "quote_count": 2,
+       "reply_count": 8,
+       "retweet_count": 0
+      },
+      "text": "One prompt. An animated todo list built in https://t.co/UH6gFfHvbp ⚡️\n\nAdd a task and it slides in. Delete one and the rest close the gap. Flip the toggle to turn the animations on and off. https://t.co/BXLF3Y1sGC",
+      "url": "https://x.com/boltdotnew/status/2127521865266557239"
+     },
+     {
+      "author_id": "1504221988814049289",
+      "created_at": "2026-11-30T18:00:14.000Z",
+      "edit_history_tweet_ids": [
+       "2127462725093855459"
+      ],
+      "id": "2127462725093855459",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 10,
+       "impression_count": 6158,
+       "like_count": 52,
+       "quote_count": 0,
+       "reply_count": 16,
+       "retweet_count": 5
+      },
+      "text": "missed the Krea Black Friday sale?\n\nyou didn’t - same prices through Cyber Monday, 70% off Krea Max yearly.\n\nget the deal before Dec 2 👇 https://t.co/4KtRuG4XMQ",
+      "url": "https://x.com/krea_ai/status/2127462725093855459"
+     }
+    ],
+    "includes": {
+     "users": [
+      {
+       "description": "At a Self-Driving Company, people set direction. Agents execute the work. Bring Replit to your business so you can ship more, faster.",
+       "id": "366289783",
+       "name": "Replit ⠕",
+       "url": "https://t.co/2pVzkujPGx",
+       "username": "Replit",
+       "verified_type": "business"
+      },
+      {
+       "description": "The unified interface for LLMs. 400+ models (incl. 50+ free), the best prices, explorable data, private chat, & a unified API. https://t.co/qJG5mKrQ6j",
+       "id": "1681349314797240320",
+       "name": "OpenRouter",
+       "url": "https://t.co/o0u65kcJeL",
+       "username": "OpenRouter",
+       "verified_type": "business"
+      },
+      {
+       "description": "The creator-first generative AI platform. \nYour ideas. Your tools. Yours to Create.",
+       "id": "1587447284920619009",
+       "name": "Leonardo.Ai",
+       "url": "https://t.co/cRe2FQRrvQ",
+       "username": "LeonardoAi",
+       "verified_type": "business"
+      },
+      {
+       "description": "Make any song you can imagine | https://t.co/W5ho46VZWk\nhttps://t.co/DK7pVmNVnJ",
+       "id": "1519705236713189377",
+       "name": "Suno",
+       "url": "https://t.co/GBjhUbFnHE",
+       "username": "suno",
+       "verified_type": "business"
+      },
+      {
+       "description": "Build without boundaries. Create stunning web apps that scale to millions by collaborating with AI.",
+       "id": "2279695508",
+       "name": "bolt.new",
+       "url": "https://t.co/0eDjZKerjU",
+       "username": "boltdotnew",
+       "verified_type": "business"
+      },
+      {
+       "description": "delightful creative tools with AI inside – we're hiring! https://t.co/mWn3JiDT0n",
+       "id": "1504221988814049289",
+       "name": "Krea",
+       "url": "https://t.co/QRXqASFGhA",
+       "username": "krea_ai",
+       "verified_type": "business"
+      }
+     ]
+    },
+    "meta": {
+     "newest_id": "2128980167720570880",
+     "next_token": "b26v89c19zqg8o3juzoya9nnzvryi98fwl7bunu6xpa4d",
+     "oldest_id": "2127462725093855459",
+     "result_count": 6
+    }
+   }
+  },
+  {
+   "name": "official_engagement_gated",
+   "response": {
+    "data": [
+     {
+      "author_id": "1504221988814049289",
+      "created_at": "2026-11-09T17:56:33.000Z",
+      "edit_history_tweet_ids": [
+       "2119851653964898719"
+      ],
+      "id": "2119851653964898719",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 121,
+       "impression_count": 27116,
+       "like_count": 269,
+       "quote_count": 5,
+       "reply_count": 91,
+       "retweet_count": 29
+      },
+      "text": "say hi to your new creative teammates. \n\nthis is the most powerful update we ever made for teams, it completely changed how our creatives work.\n\ncoming soon, comment for early access 👇 https://t.co/an7b5G3PHh",
+      "url": "https://x.com/krea_ai/status/2119851653964898719"
+     }
+    ],
+    "includes": {
+     "users": [
+      {
+       "description": "delightful creative tools with AI inside – we're hiring! https://t.co/mWn3JiDT0n",
+       "id": "1504221988814049289",
+       "name": "Krea",
+       "url": "https://t.co/QRXqASFGhA",
+       "username": "krea_ai",
+       "verified_type": "business"
+      }
+     ]
+    },
+    "meta": {
+     "newest_id": "2119851653964898719",
+     "next_token": "b26v89c19zqg8o3juzlzcxcyj5krr7eb44zrgd5b4tmrh",
+     "oldest_id": "2119851653964898719",
+     "result_count": 1
+    }
+   }
+  },
+  {
+   "name": "discovery_broad",
+   "response": {
+    "data": [
+     {
+      "author_id": "1031884335157149696",
+      "created_at": "2026-12-02T12:47:46.000Z",
+      "edit_history_tweet_ids": [
+       "2128108866860962289"
+      ],
+      "id": "2128108866860962289",
+      "lang": "en",
+      "note_tweet": {
+       "entities": {
+        "mentions": [
+         {
+          "end": 347,
+          "id": "2069816074112286720",
+          "start": 337,
+          "username": "explabsai"
+         }
+        ]
+       },
+       "text": "how to use america's largest open-source model free for 48 hours\n\namazon just launched Ergo with free hosted access.\n\n> key numbers\n- 1.1 trillion parameter moe\n- 1m context\n- tops open-source benchmarks\n- free for 48 hours\n\n> what it is\n- Ergo is an open-source model from amazon\n- it is america's largest open-source model\n- shared by @explabsai\n\n> steps\n- link in comment \n- access Ergo via the hosted link\n- use it within 48 hours of launch\n\n> the catch\n- free only for 48 hours from launch\n- it is a huge model\n- access is via the hosted link\n\nbookmark this."
+      },
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 100,
+       "like_count": 2,
+       "quote_count": 0,
+       "reply_count": 3,
+       "retweet_count": 0
+      },
+      "text": "how to use america's largest open-source model free for 48 hours\n\namazon just launched Ergo with free hosted access.\n\n&gt; key numbers\n- 1.1 trillion parameter moe\n- 1m context\n- tops open-source benchmarks\n- free for 48 hours\n\n&gt; what it is\n- Ergo is an open-source model from amazon https://t.co/JZ2iJKZKNy",
+      "url": "https://x.com/0x3tom/status/2128108866860962289"
+     },
+     {
+      "author_id": "1443556113350336521",
+      "created_at": "2026-12-05T08:58:01.000Z",
+      "edit_history_tweet_ids": [
+       "2129138211511218465"
+      ],
+      "id": "2129138211511218465",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 1,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "The best test of a reading app is the pages you already read: homework, forms, the long article you keep putting off.\n\nDyslexia Browser is free for 7 days, then £7.99 a year or £1.99 a month. Or £9.99 once for Lifetime.\nhttps://t.co/TODbvtxNw1\n\n#Dyslexia #VisualStress https://t.co/Fjv7WA1iYK",
+      "url": "https://x.com/DyslexiaBrowser/status/2129138211511218465"
+     },
+     {
+      "author_id": "2034230496851554305",
+      "created_at": "2026-12-05T05:44:33.000Z",
+      "edit_history_tweet_ids": [
+       "2129089521136619625"
+      ],
+      "id": "2129089521136619625",
+      "lang": "en",
+      "note_tweet": {
+       "text": "I’m deleting this soon because it’s lowkey a formula to PRINT MONEY.\n\nAI SIDE HUSTLE (Claude Edition).\n\nYou can make $10,000/month working just a few hours a week — from anywhere in the world.\n\nLike, RT and Comment ‘NEED’ & I’ll DM you the full guide for FREE.\n\nFollow me first so I can DM.\n\nFREE for 48 hours only."
+      },
+      "public_metrics": {
+       "bookmark_count": 5,
+       "impression_count": 1959,
+       "like_count": 18,
+       "quote_count": 0,
+       "reply_count": 38,
+       "retweet_count": 11
+      },
+      "text": "I’m deleting this soon because it’s lowkey a formula to PRINT MONEY.\n\nAI SIDE HUSTLE (Claude Edition).\n\nYou can make $10,000/month working just a few hours a week — from anywhere in the world.\n\nLike, RT and Comment ‘NEED’ &amp; I’ll DM you the full guide for FREE.\n\nFollow me first so https://t.co/2OcxGzadaV",
+      "url": "https://x.com/HeyRohhit/status/2129089521136619625"
+     },
+     {
+      "author_id": "2077784303275040769",
+      "created_at": "2026-12-09T03:59:51.000Z",
+      "edit_history_tweet_ids": [
+       "2130512723868111184"
+      ],
+      "id": "2130512723868111184",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 24,
+       "like_count": 1,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "SubQ Savant 1.4 free for 7 Days on https://t.co/Jplylncqy5 with 4M context window.\nIt is free on opencode too.\n#AI #Model #code",
+      "url": "https://x.com/codewithyousaf/status/2130512723868111184"
+     },
+     {
+      "author_id": "2008696688714858496",
+      "created_at": "2026-12-07T13:31:54.000Z",
+      "edit_history_tweet_ids": [
+       "2129931912756244631"
+      ],
+      "id": "2129931912756244631",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 7,
+       "impression_count": 267,
+       "like_count": 15,
+       "quote_count": 0,
+       "reply_count": 5,
+       "retweet_count": 12
+      },
+      "text": "Anyone can earn $5,000/month with an AI side hustle, working 60 minutes a day!\n\nI’m sharing my beginner-friendly guide to help you. It’s free today only (normally $189).\n\nLike + comment \"GUIDE\" &amp; I'll DM it to you.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/oMZtLqFyGE",
+      "url": "https://x.com/LimitlessPathHQ/status/2129931912756244631"
+     },
+     {
+      "author_id": "1393408851957800964",
+      "created_at": "2026-12-07T15:09:08.000Z",
+      "edit_history_tweet_ids": [
+       "2129956381067522419"
+      ],
+      "id": "2129956381067522419",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 1,
+       "impression_count": 60,
+       "like_count": 2,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Anyone can earn $5,000/month with an AI side hustle, working 60 minutes a day!\n\nI’m sharing my beginner-friendly guide to help you. It’s free today only (normally $189).\n\nLike + comment \"GUIDE\" &amp; I'll DM it to you.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/XUpnzUBXvP",
+      "url": "https://x.com/MdRoki05208286/status/2129956381067522419"
+     },
+     {
+      "author_id": "2116812702290956288",
+      "created_at": "2026-12-02T14:42:34.000Z",
+      "edit_history_tweet_ids": [
+       "2128137753653350433"
+      ],
+      "id": "2128137753653350433",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 192,
+       "like_count": 34,
+       "quote_count": 0,
+       "reply_count": 13,
+       "retweet_count": 19
+      },
+      "text": "ChatGPT + laptop + internet connection + 60 minutes per day = $9500 every month.\n\nI normally sell this guide for $81, but for the next 48 hours, it’s yours 100% FREE.\n\nTo get it FREE: -\n\n1. Follow me\n2. Retweet\n3. Like + Reply \" Ai \"\n\nMust follow me to get DM. Free for 48 hours https://t.co/sxfZn3LwFn",
+      "url": "https://x.com/AwaisMiller56/status/2128137753653350433"
+     },
+     {
+      "author_id": "1675548718055972870",
+      "created_at": "2026-12-05T14:36:59.000Z",
+      "edit_history_tweet_ids": [
+       "2129223513118843356"
+      ],
+      "id": "2129223513118843356",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 1,
+       "impression_count": 134,
+       "like_count": 4,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 1
+      },
+      "text": "📬 Meet https://t.co/wAykVY02a6!\n\nBring Gmail, Outlook, iCloud &amp; IMAP into one desktop app.\n\n✨ AI integrations\n🔒 Direct provider connections\n🪟 Windows &amp; macOS\n\nTry it free for 7 days!\nhttps://t.co/k0VAOhW1VY\n\n#Windows #Productivity #EmailMarketing https://t.co/FFVtY0g9vN",
+      "url": "https://x.com/AESHABHAVSAR_/status/2129223513118843356"
+     },
+     {
+      "author_id": "2060017829294776320",
+      "created_at": "2026-12-04T18:16:27.000Z",
+      "edit_history_tweet_ids": [
+       "2128916355378196622"
+      ],
+      "id": "2128916355378196622",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 12,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "👑 Free in Cobrex you get AI signals. With PRO, everything unlimited plus the reasoning behind each signal. With ELITE, the pro level: model variables and Cobrex Pulse. Try PRO or ELITE free for 7 days. https://t.co/7fVs5OAG1Z\n\n#Cobrex #CobrexIO #CobrexAI #CobrexIA https://t.co/JKo80KAG2X",
+      "url": "https://x.com/cobrexio/status/2128916355378196622"
+     },
+     {
+      "author_id": "153398407",
+      "created_at": "2026-12-05T04:42:32.000Z",
+      "edit_history_tweet_ids": [
+       "2129073918015140015"
+      ],
+      "id": "2129073918015140015",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 8,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "I thought you'd like this quote from The Economist Espresso app. You can try Espresso free for 7 days https://t.co/gJQcPISTV6",
+      "url": "https://x.com/HarrisRWood/status/2129073918015140015"
+     },
+     {
+      "author_id": "1487921253000388614",
+      "created_at": "2026-12-05T14:17:02.000Z",
+      "edit_history_tweet_ids": [
+       "2129218491790303356"
+      ],
+      "id": "2129218491790303356",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 513,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 1,
+       "retweet_count": 0
+      },
+      "text": "⏰ 1 pm et | 🏀 APP STATE @ KENTUCKY\n\n💸 try dubclub free for 7 days: https://t.co/3rPpw1Lp2C\n\napp state +17.5 + 1 more ↓ https://t.co/MIlYJ7kpos",
+      "url": "https://x.com/tkbpicks/status/2129218491790303356"
+     },
+     {
+      "author_id": "1950542314331615232",
+      "created_at": "2026-12-04T18:13:12.000Z",
+      "edit_history_tweet_ids": [
+       "2128915539401830604"
+      ],
+      "id": "2128915539401830604",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 2,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "One Native AI. Twenty-One Studios. Zero Bloat.\n\nMost AI apps are huge. Arc is 9.1 MB, with offline AI, a voice wake word, and local models that unload to 0 MB RAM when idle.\n\nTry it free for 48 hours:\nhttps://t.co/3AcFoaZ59m https://t.co/v7RAQQtU0L",
+      "url": "https://x.com/AksJindal64150/status/2128915539401830604"
+     },
+     {
+      "author_id": "1647454194100764672",
+      "created_at": "2026-12-04T16:02:32.000Z",
+      "edit_history_tweet_ids": [
+       "2128882655194476715"
+      ],
+      "id": "2128882655194476715",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 217,
+       "like_count": 4,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 1
+      },
+      "text": "Your email app shouldn't be another monthly bill.\nhttps://t.co/fun2DYSbh0 for Windows:\n📥 All your inboxes in one place\n 🤖 AI summaries and replies, with your own key\n📅 Calendar and notes built in\n \n Free for 7 days, then $4.99 once. No subscription.\n https://t.co/oU5YVs8A32 https://t.co/oyVxaOumwk",
+      "url": "https://x.com/DarshPatel2714/status/2128882655194476715"
+     },
+     {
+      "author_id": "2128593999082463232",
+      "created_at": "2026-12-03T21:24:50.000Z",
+      "edit_history_tweet_ids": [
+       "2128601377135849816"
+      ],
+      "id": "2128601377135849816",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 19,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Winnrs is an AI sports picks app.\n\nEvery game gets a call, the case behind it and what could go wrong. Every result is graded in public, losses included.\n\nNFL · NBA · NHL · College\nTry Pro free for 7 days: https://t.co/p69zlbeBnF\n\nFor information only. Winnrs never takes wagers. https://t.co/dNE5ybMeeh",
+      "url": "https://x.com/WinnrsHQ/status/2128601377135849816"
+     },
+     {
+      "author_id": "341422666",
+      "created_at": "2026-12-03T06:50:49.000Z",
+      "edit_history_tweet_ids": [
+       "2128381424445145518"
+      ],
+      "id": "2128381424445145518",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 9,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "I thought you'd like this quote from The Economist Espresso app. You can try Espresso free for 7 days https://t.co/QIYRiRRBFw",
+      "url": "https://x.com/GianPieroCroppo/status/2128381424445145518"
+     },
+     {
+      "author_id": "153398407",
+      "created_at": "2026-12-03T04:50:45.000Z",
+      "edit_history_tweet_ids": [
+       "2128351208486187197"
+      ],
+      "id": "2128351208486187197",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 7,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "I thought you'd like this quote from The Economist Espresso app. You can try Espresso free for 7 days https://t.co/ubsnYneBX3",
+      "url": "https://x.com/HarrisRWood/status/2128351208486187197"
+     },
+     {
+      "author_id": "153398407",
+      "created_at": "2026-12-09T04:59:50.000Z",
+      "edit_history_tweet_ids": [
+       "2130527819327537376"
+      ],
+      "id": "2130527819327537376",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 3,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "I thought you'd like this quote from The Economist Espresso app. You can try Espresso free for 7 days https://t.co/ho9cDlYUec",
+      "url": "https://x.com/HarrisRWood/status/2130527819327537376"
+     },
+     {
+      "author_id": "1654507785491738624",
+      "created_at": "2026-12-08T07:48:12.000Z",
+      "edit_history_tweet_ids": [
+       "2130207804304867760"
+      ],
+      "id": "2130207804304867760",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 19,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Shipped your AI app? Now you need a demo video, with your face and your screen.\n\nScreen &amp; Me records both in one take and zooms in wherever you click. No editing night.\n\nFree for 7 days on Mac:\nhttps://t.co/uZhduIafYi https://t.co/0nzjU15JM7",
+      "url": "https://x.com/Chrischen0617/status/2130207804304867760"
+     },
+     {
+      "author_id": "153398407",
+      "created_at": "2026-12-04T04:56:50.000Z",
+      "edit_history_tweet_ids": [
+       "2128715126782017776"
+      ],
+      "id": "2128715126782017776",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 13,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "I thought you'd like this quote from The Economist Espresso app. You can try Espresso free for 7 days https://t.co/rK82FBengB",
+      "url": "https://x.com/HarrisRWood/status/2128715126782017776"
+     },
+     {
+      "author_id": "1257618332829835264",
+      "created_at": "2026-12-03T08:00:14.000Z",
+      "edit_history_tweet_ids": [
+       "2128398894577135766"
+      ],
+      "id": "2128398894577135766",
+      "lang": "en",
+      "note_tweet": {
+       "entities": {
+        "urls": [
+         {
+          "display_url": "app.getavori.com",
+          "end": 378,
+          "expanded_url": "https://app.getavori.com",
+          "start": 355,
+          "url": "https://t.co/rR2p67vsRj"
+         }
+        ]
+       },
+       "text": "FREE $149 PRO PLAN FOR 7 DAYS  😳\n\navori puts every top model in one agent workspace\npro is $149 a month, the trial is free for 7 days\n\n- claude, chatgpt, gemini, grok and muse in one place\n- pro carries 100,000 ai credits a month\n\n> sign up on the link below and add a card, nothing charged today\n> cancel in settings before day 7 to pay nothing\n\nclaim: \nhttps://t.co/rR2p67vsRj\n\none honest thing: forget to cancel and it charges $149, credits also burn fast on top models\n\nwould you burn a free week on it ?"
+      },
+      "public_metrics": {
+       "bookmark_count": 105,
+       "impression_count": 9717,
+       "like_count": 89,
+       "quote_count": 0,
+       "reply_count": 13,
+       "retweet_count": 2
+      },
+      "text": "FREE $149 PRO PLAN FOR 7 DAYS  😳\n\navori puts every top model in one agent workspace\npro is $149 a month, the trial is free for 7 days\n\n- claude, chatgpt, gemini, grok and muse in one place\n- pro carries 100,000 ai credits a month\n\n&gt; sign up on the link below and add a card, https://t.co/vhvJfjlfA0",
+      "url": "https://x.com/kawaidgaf/status/2128398894577135766"
+     },
+     {
+      "author_id": "1899823350811099136",
+      "created_at": "2026-12-05T14:05:40.000Z",
+      "edit_history_tweet_ids": [
+       "2129215633149604073"
+      ],
+      "id": "2129215633149604073",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 41,
+       "like_count": 1,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "🎯 Bayer Leverkusen vs B. Monchengladbach\n⚔️ Over 1.5 goals\n🕒 14:30 05/12\n🏆 GERMANY - BUNDESLIGA\n\n🆓 Try Premium free for 7 days in the Sports Tips Star app https://t.co/w6LXFAhgiC https://t.co/io6BluI68j",
+      "url": "https://x.com/StarSportsTips/status/2129215633149604073"
+     },
+     {
+      "author_id": "153398407",
+      "created_at": "2026-12-08T04:43:30.000Z",
+      "edit_history_tweet_ids": [
+       "2130161320951742911"
+      ],
+      "id": "2130161320951742911",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 6,
+       "like_count": 1,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "I thought you'd like this quote from The Economist Espresso app. You can try Espresso free for 7 days https://t.co/BWYXm7yXAz",
+      "url": "https://x.com/HarrisRWood/status/2130161320951742911"
+     },
+     {
+      "author_id": "1943077797846478849",
+      "created_at": "2026-12-03T19:10:37.000Z",
+      "edit_history_tweet_ids": [
+       "2128567600300855379"
+      ],
+      "id": "2128567600300855379",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 51,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Visiting DC this Christmas with little ones? 🎄✨ Every airline's family rules, from strollers to seating, in one app. Try Velivolo free for 7 days: https://t.co/871pgY9KDp https://t.co/LQI2wNsxhD",
+      "url": "https://x.com/velivolotravel/status/2128567600300855379"
+     },
+     {
+      "author_id": "1899823350811099136",
+      "created_at": "2026-12-05T19:04:30.000Z",
+      "edit_history_tweet_ids": [
+       "2129290836232036479"
+      ],
+      "id": "2129290836232036479",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 40,
+       "like_count": 1,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "🎯 Universitario de Vinto vs Oriente Petrolero\n⚔️ Over 1.5 goals\n🕒 19:30 05/12\n🏆 BOLIVIA - DIVISION PROFESIONAL\n\n🆓 Try Premium free for 7 days in the Sports Tips Star app https://t.co/w6LXFAhO8a https://t.co/E8uWr5Iuk0",
+      "url": "https://x.com/StarSportsTips/status/2129290836232036479"
+     },
+     {
+      "author_id": "1943077797846478849",
+      "created_at": "2026-12-03T20:25:24.000Z",
+      "edit_history_tweet_ids": [
+       "2128586418620342753"
+      ],
+      "id": "2128586418620342753",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 4,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Flying through DFW with little ones this Christmas? 🎄✈️ Every airline's family rules, from strollers to seating, in one app. Try Velivolo free for 7 days: https://t.co/871pgY9KDp https://t.co/lnL3QnQyV9",
+      "url": "https://x.com/velivolotravel/status/2128586418620342753"
+     }
+    ],
+    "includes": {
+     "users": [
+      {
+       "description": "🛡️ Crypto hack alerts & scam warnings\n⚡ Breaking news before it trends\n🔎 Built Tom News · no gatekeeping\n🤖 Building AI agents for crypto",
+       "id": "1031884335157149696",
+       "name": "Tom",
+       "url": "https://t.co/XWvDHELcFd",
+       "username": "0x3tom",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Made for dyslexic readers 💛\nNews, recipes, homework: read the web your way 🌐\nDyslexia-friendly fonts, colours & reader mode. iOS & Android 👇",
+       "id": "1443556113350336521",
+       "name": "Dyslexia Browser - Mobile App",
+       "url": "https://t.co/sXnpFrT6KL",
+       "username": "DyslexiaBrowser",
+       "verified_type": "none"
+      },
+      {
+       "description": "I post daily AI insights, workflows, tools & resources for builders and creators staying ahead of the curve. DM for collabs 📩heyrohhit@gmail.com",
+       "id": "2034230496851554305",
+       "name": "Rohit",
+       "url": "",
+       "username": "HeyRohhit",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Free AI Explorere",
+       "id": "2077784303275040769",
+       "name": "CWY",
+       "url": "",
+       "username": "codewithyousaf",
+       "verified_type": "none"
+      },
+      {
+       "description": "Exploring the future of AI | Technology enthusiast | Building ideas for tomorrow.\nEmail or dm me📩\nlunaai88001@gmail.com",
+       "id": "2008696688714858496",
+       "name": "Luna Ai Girl",
+       "url": "",
+       "username": "LimitlessPathHQ",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Al Educator. Helping you to make money with Al, Tech Tools & Digital Skills |📨Collab👇 mdrockybulislam024@gmail.com",
+       "id": "1393408851957800964",
+       "name": "MD.Rocky",
+       "url": "",
+       "username": "MdRoki05208286",
+       "verified_type": "none"
+      },
+      {
+       "description": "Exploring AI, Tech & Innovation.\nSharing powerful AI tools, prompts, and breakthroughs.\nBuilding at the edge of what's next.\nDM for Collaborations.",
+       "id": "2116812702290956288",
+       "name": "Awais Miller",
+       "url": "",
+       "username": "AwaisMiller56",
+       "verified_type": "none"
+      },
+      {
+       "description": "",
+       "id": "1675548718055972870",
+       "name": "AESHA BHAVSAR",
+       "url": "https://t.co/hVInb5Nt7J",
+       "username": "AESHABHAVSAR_",
+       "verified_type": "none"
+      },
+      {
+       "description": "🌎 Your Global Assets Platform.\n📊 Crypto · Stocks · Markets — real time.\n🔔 Smart price alerts.\n📈 Portfolio & watchlist in one place.",
+       "id": "2060017829294776320",
+       "name": "Cobrex",
+       "url": "https://t.co/xhyeeSWriB",
+       "username": "cobrexio",
+       "verified_type": "none"
+      },
+      {
+       "description": "",
+       "id": "153398407",
+       "name": "Harris R. Wood",
+       "url": "",
+       "username": "HarrisRWood",
+       "verified_type": "none"
+      },
+      {
+       "description": "📍 your daily home for sports betting\n🎯 free picks for every game, every day\n🏟️ NFL | NBA | MLB | NHL | CFB | CBB\n📩 biz inq: dm or tkbpicks@gmail.com",
+       "id": "1487921253000388614",
+       "name": "TKB Picks",
+       "url": "https://t.co/DUvvPFZjVZ",
+       "username": "tkbpicks",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Student dev 🇮🇳 AI agents, robots & games. Building in public. Currently: Agent-trace (replay viewer for coding agents)",
+       "id": "1950542314331615232",
+       "name": "Aks Jindal",
+       "url": "",
+       "username": "AksJindal64150",
+       "verified_type": "none"
+      },
+      {
+       "description": "Product Design Engineer at https://t.co/Y8V87uiYgK",
+       "id": "1647454194100764672",
+       "name": "Darsh Patel",
+       "url": "https://t.co/9h5Qvq48MM",
+       "username": "DarshPatel2714",
+       "verified_type": "none"
+      },
+      {
+       "description": "Sharper AI sports picks for NFL, NBA, NHL and college. Our chance vs. the price on every call, plus the why. For entertainment and information. No wagers.",
+       "id": "2128593999082463232",
+       "name": "Winnrs AI | Sports Picks",
+       "url": "https://t.co/xZfBsEUHoE",
+       "username": "WinnrsHQ",
+       "verified_type": "none"
+      },
+      {
+       "description": "MD, MPH, gazing into space, reading poetry and taking naps.",
+       "id": "341422666",
+       "name": "Gian Piero Croppo MD",
+       "url": "https://t.co/fPdMqMI97i",
+       "username": "GianPieroCroppo",
+       "verified_type": "none"
+      },
+      {
+       "description": "AI SaaS 创业者 ｜ AI startup builder\n丝滑录屏软件：screen&me",
+       "id": "1654507785491738624",
+       "name": "Kan Chen",
+       "url": "https://t.co/2WI1Qt1We6",
+       "username": "Chrischen0617",
+       "verified_type": "blue"
+      },
+      {
+       "description": "𝖺𝗂 𝖼𝗋𝖾𝖺𝗍𝗈𝗋 & 𝖽𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋 | 𝖻𝗎𝗂𝗅𝖽𝗂𝗇𝗀 𝗂𝗇 𝗉𝗎𝖻𝗅𝗂𝖼 𝖺𝗇𝖽 𝗌𝗁𝖺𝗋𝗂𝗇𝗀 𝗁𝗈𝗐 𝗒𝗈𝗎 𝖼𝖺𝗇 𝗍𝗈𝗈\n\nbusiness: kawaidgaf@gmail.com",
+       "id": "1257618332829835264",
+       "name": "Kawai",
+       "url": "https://t.co/v3lubeyAjf",
+       "username": "kawaidgaf",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Sports tips with the highest accuracy, constantly evovling using AI.",
+       "id": "1899823350811099136",
+       "name": "Sports Tips Star",
+       "url": "https://t.co/sXlIxUXPzB",
+       "username": "StarSportsTips",
+       "verified_type": "none"
+      },
+      {
+       "description": "THE FAMILY TRAVEL APP 🌎",
+       "id": "1943077797846478849",
+       "name": "Velivolo",
+       "url": "https://t.co/eXWRoNW7C9",
+       "username": "velivolotravel",
+       "verified_type": "blue"
+      }
+     ]
+    },
+    "meta": {
+     "newest_id": "2130527819327537376",
+     "next_token": "b26v89c19zqg8o3juzoyp8tmzhlgllnkjd6mr5qks5if1",
+     "oldest_id": "2128108866860962289",
+     "result_count": 25
+    }
+   }
+  }
+ ]
+}
