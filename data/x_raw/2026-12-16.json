@@ -1,0 +1,945 @@
+{
+ "fetched_at": "2026-12-16T12:11:31.109Z",
+ "results": [
+  {
+   "name": "official_time_limited",
+   "response": {
+    "data": [
+     {
+      "author_id": "1799294856822673408",
+      "conversation_id": "2133128956073120079",
+      "created_at": "2026-12-16T09:15:49.000Z",
+      "edit_history_tweet_ids": [
+       "2133128662031421634",
+       "2133128956073120079"
+      ],
+      "id": "2133128956073120079",
+      "lang": "en",
+      "note_tweet": {
+       "text": "Kling 4.5 Preview is now officially available to all creators worldwide!\n\nJump into Kling on the web or desktop and explore what's possible. You can also connect via MCP, CLI or plugins to take your creative workflow even further.\n\nComing soon to the Kling mobile app. Stay tuned! \n\nPlus, enjoy up to 50% off Kling 4.5 Preview for subscribers during the launch offer, through Dec 21, 2026 (UTC−8). Starting at just $0.014/s.\n\nStart creating today!"
+      },
+      "public_metrics": {
+       "bookmark_count": 520,
+       "impression_count": 125300,
+       "like_count": 1525,
+       "quote_count": 13,
+       "reply_count": 35,
+       "retweet_count": 86
+      },
+      "text": "Kling 4.5 Preview is now officially available to all creators worldwide!\n\nJump into Kling on the web or desktop and explore what's possible. You can also connect via MCP, CLI or plugins to take your creative workflow even further.\n\nComing soon to the Kling mobile app. Stay tuned! https://t.co/tA3hqZuiFo",
+      "url": "https://x.com/Kling_ai/status/2133128956073120079"
+     },
+     {
+      "author_id": "1712267009483022336",
+      "conversation_id": "2132100966166176236",
+      "created_at": "2026-12-13T13:10:57.000Z",
+      "edit_history_tweet_ids": [
+       "2132100966166176236"
+      ],
+      "id": "2132100966166176236",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 102,
+       "impression_count": 65080,
+       "like_count": 709,
+       "quote_count": 4,
+       "reply_count": 61,
+       "retweet_count": 413
+      },
+      "text": "Last day to get 365 days of Unlimited Seedance 2.5 Draft Mode.\n\n&gt; Unlimited 480p drafts for 0 credits, up to 30 sec each\n&gt; Test the fight, the acting, the camera work and the VFX\n&gt; Finish your best take in 1080p\n\nEnds December 13, 23:59 UTC. https://t.co/r8PTPoq6nI",
+      "url": "https://x.com/higgsfield_ai/status/2132100966166176236"
+     },
+     {
+      "author_id": "366289783",
+      "conversation_id": "2131516885980021115",
+      "created_at": "2026-12-11T22:30:01.000Z",
+      "edit_history_tweet_ids": [
+       "2131516885980021115"
+      ],
+      "id": "2131516885980021115",
+      "lang": "en",
+      "note_tweet": {
+       "entities": {
+        "mentions": [
+         {
+          "end": 1161,
+          "id": "15081058",
+          "start": 1152,
+          "username": "lhchavez"
+         }
+        ],
+        "urls": [
+         {
+          "display_url": "docs.replit.com/build/import-f…",
+          "end": 407,
+          "expanded_url": "http://docs.replit.com/build/import-from-anything",
+          "start": 384,
+          "url": "https://t.co/CpuJvlVOeQ"
+         },
+         {
+          "display_url": "luma.com/cogmgjot",
+          "end": 537,
+          "expanded_url": "http://luma.com/cogmgjot",
+          "start": 514,
+          "url": "https://t.co/NN8pOJZVLl"
+         },
+         {
+          "display_url": "replit.com/partners/micro…",
+          "end": 838,
+          "expanded_url": "http://replit.com/partners/microsoft",
+          "start": 815,
+          "url": "https://t.co/fVSUohI3eg"
+         },
+         {
+          "display_url": "replit.com/signup",
+          "end": 1085,
+          "expanded_url": "http://replit.com/signup",
+          "start": 1062,
+          "url": "https://t.co/ar24CQLgK2"
+         },
+         {
+          "display_url": "youtu.be/sztJ4zP-sKU",
+          "end": 1283,
+          "expanded_url": "http://youtu.be/sztJ4zP-sKU",
+          "start": 1260,
+          "url": "https://t.co/b8LMiSiFvp"
+         }
+        ]
+       },
+       "text": "This Week in Replit\n\n1) Move your Anything app to Replit. Anything is winding down its AI app builder and hosting, and recommends Replit as its official migration path. Export your project as a ZIP, import it into Replit, and Replit walks you through getting it running and published again. No coding background needed. Publish on Replit before Anything hosting ends on January 4.\n\n→ https://t.co/CpuJvlVOeQ\n\nBuilding somewhere else? Our Deep Dive on Tuesday covers moving any project to Replit (Dec 15, 9 AM PT): https://t.co/NN8pOJZVLl\n\n2) Your Microsoft work context, now in Replit. Work IQ is now available in Replit for enterprise teams. Bring permission-aware context from Microsoft 365 and business applications into everything you build with Replit, including mail, calendar, docs, SharePoint, and more.\n\n→ https://t.co/fVSUohI3eg\n\n3) Try Replit Core free with your work email. Sign up with an eligible work email and get a 3-day Core trial with $10 in credits, no credit card needed. Know a coworker who hasn't tried Replit yet? Send this their way.\n\n→ https://t.co/ar24CQLgK2\n\nFull replay of today's show, with Replit CTO Luis Héctor Chávez (@lhchavez) on whether AI just broke encryption: what's real, what's hype, and what Replit has already done: https://t.co/b8LMiSiFvp"
+      },
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 5544,
+       "like_count": 32,
+       "quote_count": 1,
+       "reply_count": 11,
+       "retweet_count": 2
+      },
+      "text": "This Week in Replit\n\n1) Move your Anything app to Replit. Anything is winding down its AI app builder and hosting, and recommends Replit as its official migration path. Export your project as a ZIP, import it into Replit, and Replit walks you through getting it running and https://t.co/iBs5OwrXsT",
+      "url": "https://x.com/Replit/status/2131516885980021115"
+     },
+     {
+      "author_id": "1599587232175849472",
+      "conversation_id": "2130710782535249963",
+      "created_at": "2026-12-09T17:06:51.000Z",
+      "edit_history_tweet_ids": [
+       "2130710782535249963"
+      ],
+      "id": "2130710782535249963",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 83,
+       "impression_count": 187397,
+       "like_count": 435,
+       "quote_count": 59,
+       "reply_count": 84,
+       "retweet_count": 49
+      },
+      "text": "Introducing multiplayer for Teammates.\n\nMultiple Teammates can now work together in the same chat.\n\nThey share context, hand off tasks, and review each other alongside coworkers invited to the Project. https://t.co/2mWP2BD84i",
+      "url": "https://x.com/perplexity_ai/status/2130710782535249963"
+     }
+    ],
+    "includes": {
+     "users": [
+      {
+       "description": "Join KLING AI Community💫\nDiscord:https://t.co/kUVSFwBlEu \nTikTok:https://t.co/J7oMx5kPxn \nIG:https://t.co/DDAKgGvLqh",
+       "id": "1799294856822673408",
+       "name": "Kling AI",
+       "url": "https://t.co/qiuazczD2J",
+       "username": "Kling_ai",
+       "verified_type": "blue"
+      },
+      {
+       "description": "The AI-native creative suite",
+       "id": "1712267009483022336",
+       "name": "Higgsfield AI 🧩",
+       "url": "https://t.co/uJcxvH8C1T",
+       "username": "higgsfield_ai",
+       "verified_type": "business"
+      },
+      {
+       "description": "At a Self-Driving Company, people set direction. Agents execute the work. Bring Replit to your business so you can ship more, faster.",
+       "id": "366289783",
+       "name": "Replit ⠕",
+       "url": "https://t.co/2pVzkujPGx",
+       "username": "Replit",
+       "verified_type": "business"
+      },
+      {
+       "description": "The work agent for the enterprise. Download on iOS, Mac, Windows, and Android.",
+       "id": "1599587232175849472",
+       "name": "Perplexity",
+       "url": "https://t.co/vJifwA3Thy",
+       "username": "perplexity_ai",
+       "verified_type": "business"
+      }
+     ]
+    },
+    "meta": {
+     "newest_id": "2133128956073120079",
+     "next_token": "b26v89c19zqg8o3juzrv48ry1jdsx7a4ds83uejkmjgxp",
+     "oldest_id": "2130710782535249963",
+     "result_count": 4
+    }
+   }
+  },
+  {
+   "name": "official_engagement_gated",
+   "response": {
+    "meta": {
+     "result_count": 0
+    }
+   }
+  },
+  {
+   "name": "discovery_broad",
+   "response": {
+    "data": [
+     {
+      "author_id": "4222123335",
+      "conversation_id": "2131080423233233076",
+      "created_at": "2026-12-10T17:35:41.000Z",
+      "edit_history_tweet_ids": [
+       "2131080423233233076"
+      ],
+      "id": "2131080423233233076",
+      "lang": "en",
+      "note_tweet": {
+       "entities": {
+        "hashtags": [
+         {
+          "end": 582,
+          "start": 572,
+          "tag": "astrology"
+         },
+         {
+          "end": 587,
+          "start": 583,
+          "tag": "app"
+         },
+         {
+          "end": 591,
+          "start": 588,
+          "tag": "ai"
+         }
+        ],
+        "urls": [
+         {
+          "display_url": "moonbeamastro.com",
+          "end": 135,
+          "expanded_url": "http://moonbeamastro.com",
+          "start": 112,
+          "url": "https://t.co/c8sn5Blba8"
+         }
+        ]
+       },
+       "text": "Introducing Moonbeam AI  ✨ Try my new Astrology App Free for 7 Days ! 20% off launch sale until December 14 \n\n🔗 https://t.co/c8sn5Blba8 \n\nMoonbeam Astro is based off my personal astrological methods, notes & courses, after studying astrology my whole life and doing over 4000 personal readings. Its astrological calculations are made with world-class professional astrology software. \n\nWhether you’re curious about your birth chart, current transits, locational astrology, love and relationship synastry, professions or solar returns, Moonbeam Astro can do it and more! \n\n#astrology #app #ai"
+      },
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 717,
+       "like_count": 16,
+       "quote_count": 0,
+       "reply_count": 2,
+       "retweet_count": 3
+      },
+      "text": "Introducing Moonbeam AI  ✨ Try my new Astrology App Free for 7 Days ! 20% off launch sale until December 14 \n\n🔗 https://t.co/d3BeY6k8bC \n\nMoonbeam Astro is based off my personal astrological methods, notes &amp; courses, after studying astrology my whole life and doing over 4000 https://t.co/EeDvlTgghF",
+      "url": "https://x.com/megmoonbeam_/status/2131080423233233076"
+     },
+     {
+      "author_id": "2105930337020993536",
+      "conversation_id": "2132403208442282453",
+      "created_at": "2026-12-14T09:11:57.000Z",
+      "edit_history_tweet_ids": [
+       "2132403208442282453"
+      ],
+      "id": "2132403208442282453",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 12,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 1,
+       "retweet_count": 0
+      },
+      "text": "Meet KonnektMi — your entire digital identity in one place! One link. One scan. Zero app! 🔥 \n\nStart FREE forever (no credit card required) or try Pro &amp; Ultra free for 7 days! ✨ \n\nGet limited time launch offers of 20% off on Pro plans and 30% off on Ultra! (Promo codes below 👇) https://t.co/W0DahW1av1",
+      "url": "https://x.com/konnektmi_/status/2132403208442282453"
+     },
+     {
+      "author_id": "2130981586925395968",
+      "conversation_id": "2131037934748827692",
+      "created_at": "2026-12-10T14:46:51.000Z",
+      "edit_history_tweet_ids": [
+       "2131037934748827692"
+      ],
+      "id": "2131037934748827692",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 1,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "What if your fat was a debt?\n\n1 kg of fat ≈ 7,700 kcal. In Payoff that's a £7,700 loan (game money, £1 = 1 kcal).\n\nEat less than you burn and you pay it off. The app works out your own debt-free date.\n\nTry it free for 7 days, no card: https://t.co/76HElW9GgO",
+      "url": "https://x.com/getpayoffapp/status/2131037934748827692"
+     },
+     {
+      "author_id": "2097353215218176000",
+      "conversation_id": "2131043917206565013",
+      "created_at": "2026-12-10T15:10:37.000Z",
+      "edit_history_tweet_ids": [
+       "2131043917206565013"
+      ],
+      "id": "2131043917206565013",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 174,
+       "like_count": 4,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "Your Mac's orange dot means an app is listening. Do you know which one?\n\nSlane tells you who turned on your camera or mic, shows every app that can use them, and turns off the ones you don't use.\n\nPlus a malware scan.\n\nFree for 7 days, then pay once → https://t.co/Qwu1TxH0yq https://t.co/J6sEEjaYgb",
+      "url": "https://x.com/useslane/status/2131043917206565013"
+     },
+     {
+      "author_id": "2024157367341129728",
+      "conversation_id": "2132047499418378626",
+      "created_at": "2026-12-13T09:38:30.000Z",
+      "edit_history_tweet_ids": [
+       "2132047499418378626"
+      ],
+      "id": "2132047499418378626",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 304,
+       "like_count": 24,
+       "quote_count": 0,
+       "reply_count": 16,
+       "retweet_count": 19
+      },
+      "text": "I found a loophole that's PRINTING ME MONEY 24/7\n\nIt's an AI SIDE HUSTLE.\n\nYou can earn $3,700 working just a few hours from anywhere in the world.\n\nComment 'AI' and I will DM you my exclusive guide 100% FREE.\n\nMust follow me so I can send you DM.\n\nFREE for 48 hours only. https://t.co/y2UT3mRhVZ",
+      "url": "https://x.com/AiRohet56267/status/2132047499418378626"
+     },
+     {
+      "author_id": "2022997560802312192",
+      "conversation_id": "2131556463583932809",
+      "created_at": "2026-12-12T01:07:17.000Z",
+      "edit_history_tweet_ids": [
+       "2131556463583932809"
+      ],
+      "id": "2131556463583932809",
+      "lang": "en",
+      "note_tweet": {
+       "entities": {
+        "mentions": [
+         {
+          "end": 235,
+          "id": "2022997560802312192",
+          "start": 224,
+          "username": "nahid_tech"
+         }
+        ]
+       },
+       "text": "ChatGPT + laptop + internet connection + an hour a day = $329/day\n\nI usually charge $87 for this guide, but today it's absolutely free.\n\nLike + comment 'AI' and I'll send you my step-by-step guide for FREE.\n\nMust follow me (@nahid_tech ) to get this guide in DM.\n\nFREE for 48 hours only."
+      },
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 470,
+       "like_count": 39,
+       "quote_count": 0,
+       "reply_count": 12,
+       "retweet_count": 16
+      },
+      "text": "ChatGPT + laptop + internet connection + an hour a day = $329/day\n\nI usually charge $87 for this guide, but today it's absolutely free.\n\nLike + comment 'AI' and I'll send you my step-by-step guide for FREE.\n\nMust follow me (@nahid_tech ) to get this guide in DM.\n\nFREE for 48 https://t.co/3sNfrRj8Pg",
+      "url": "https://x.com/nahid_tech/status/2131556463583932809"
+     },
+     {
+      "author_id": "2126697948608385024",
+      "conversation_id": "2132514675921211817",
+      "created_at": "2026-12-14T16:34:53.000Z",
+      "edit_history_tweet_ids": [
+       "2132514675921211817"
+      ],
+      "id": "2132514675921211817",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 59,
+       "like_count": 2,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 1
+      },
+      "text": "My AI crew asks before it acts. I answer with a 👍.\n\nOne 👍 and it drafted the vendor enquiries, then checked off the milestone.\n\nRuns on the official Claude Code with your plan. Free for 7 days: https://t.co/krQQBCm1nP https://t.co/zr7bUtJHd7",
+      "url": "https://x.com/steercamp/status/2132514675921211817"
+     },
+     {
+      "author_id": "1915405635346456577",
+      "conversation_id": "2133078900205044098",
+      "created_at": "2026-12-16T05:56:55.000Z",
+      "edit_history_tweet_ids": [
+       "2133078900205044098"
+      ],
+      "id": "2133078900205044098",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 1,
+       "impression_count": 1029,
+       "like_count": 6,
+       "quote_count": 0,
+       "reply_count": 6,
+       "retweet_count": 0
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/iSuSqWloJ9",
+      "url": "https://x.com/Shubhambais05/status/2133078900205044098"
+     },
+     {
+      "author_id": "1915405635346456577",
+      "conversation_id": "2133028169766891540",
+      "created_at": "2026-12-16T02:35:20.000Z",
+      "edit_history_tweet_ids": [
+       "2133028169766891540"
+      ],
+      "id": "2133028169766891540",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 3,
+       "impression_count": 1826,
+       "like_count": 23,
+       "quote_count": 0,
+       "reply_count": 15,
+       "retweet_count": 2
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/j9FsVRG4le",
+      "url": "https://x.com/Shubhambais05/status/2133028169766891540"
+     },
+     {
+      "author_id": "1915405635346456577",
+      "conversation_id": "2133081899551870993",
+      "created_at": "2026-12-16T06:08:50.000Z",
+      "edit_history_tweet_ids": [
+       "2133081899551870993"
+      ],
+      "id": "2133081899551870993",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 3,
+       "impression_count": 1624,
+       "like_count": 19,
+       "quote_count": 0,
+       "reply_count": 11,
+       "retweet_count": 2
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/Gtv89FjJrF",
+      "url": "https://x.com/Shubhambais05/status/2133081899551870993"
+     },
+     {
+      "author_id": "1915405635346456577",
+      "conversation_id": "2133081732245258503",
+      "created_at": "2026-12-16T06:08:10.000Z",
+      "edit_history_tweet_ids": [
+       "2133081732245258503"
+      ],
+      "id": "2133081732245258503",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 1483,
+       "like_count": 13,
+       "quote_count": 0,
+       "reply_count": 9,
+       "retweet_count": 0
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/rXbuMYNQsG",
+      "url": "https://x.com/Shubhambais05/status/2133081732245258503"
+     },
+     {
+      "author_id": "1806009855825813508",
+      "conversation_id": "2131708398161047554",
+      "created_at": "2026-12-12T11:11:02.000Z",
+      "edit_history_tweet_ids": [
+       "2131708398161047554"
+      ],
+      "id": "2131708398161047554",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 26,
+       "impression_count": 4286,
+       "like_count": 65,
+       "quote_count": 2,
+       "reply_count": 89,
+       "retweet_count": 39
+      },
+      "text": "I'm deleting this soon because it's lowkey a formula to PRINT MONEY.\n\nAI SIDE HUSTLE.\n\nYou can earn $15,000 working just a few hours a week from anywhere in the world.\n\nComment 'Hustle' and I will DM it to you for FREE\n\nMust follow me to get guide in DMs\n\nFREE for 48 hours https://t.co/OHAOJtx1qU",
+      "url": "https://x.com/james_bonds0/status/2131708398161047554"
+     },
+     {
+      "author_id": "2007824011091468288",
+      "conversation_id": "2133161933675041239",
+      "created_at": "2026-12-16T11:26:51.000Z",
+      "edit_history_tweet_ids": [
+       "2133161933675041239"
+      ],
+      "id": "2133161933675041239",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 1,
+       "impression_count": 30,
+       "like_count": 1,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 1
+      },
+      "text": "You can earn $9500/month with just ChatGPT, a laptop, an internet connection, and 60 mins a day.\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike + comment \"AI\" &amp; I'll send you my detailed guide for FREE.\nMust follow me to get the DM.\nFREE for 48 hours https://t.co/E3M68D2MBI",
+      "url": "https://x.com/Auraai20/status/2133161933675041239"
+     },
+     {
+      "author_id": "1915405635346456577",
+      "conversation_id": "2133128576342114620",
+      "created_at": "2026-12-16T09:14:18.000Z",
+      "edit_history_tweet_ids": [
+       "2133128576342114620"
+      ],
+      "id": "2133128576342114620",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 601,
+       "like_count": 6,
+       "quote_count": 0,
+       "reply_count": 7,
+       "retweet_count": 1
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/tpWDjt6bGg",
+      "url": "https://x.com/Shubhambais05/status/2133128576342114620"
+     },
+     {
+      "author_id": "2106790918338875392",
+      "conversation_id": "2133081895961522671",
+      "created_at": "2026-12-16T06:08:49.000Z",
+      "edit_history_tweet_ids": [
+       "2133081895961522671"
+      ],
+      "id": "2133081895961522671",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 22,
+       "impression_count": 358,
+       "like_count": 51,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 51
+      },
+      "text": "You can earn $9500/month with just ChatGPT, a laptop,internet connection, and 60 mins a day.\n\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike + comment \"AI\" &amp; I'll send you my detailed guide for FREE.\n\nMust follow me to get the DM.\n\nFREE for 48 hours. https://t.co/3NgYPaBKzq",
+      "url": "https://x.com/AlexAI_Coder/status/2133081895961522671"
+     },
+     {
+      "author_id": "1962607185546145792",
+      "conversation_id": "2133037804288631142",
+      "created_at": "2026-12-16T03:13:37.000Z",
+      "edit_history_tweet_ids": [
+       "2133037804288631142"
+      ],
+      "id": "2133037804288631142",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 6,
+       "impression_count": 757,
+       "like_count": 33,
+       "quote_count": 0,
+       "reply_count": 13,
+       "retweet_count": 27
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/RV59CiJ1Ix",
+      "url": "https://x.com/WhitmanXAI/status/2133037804288631142"
+     },
+     {
+      "author_id": "1841941681622679552",
+      "conversation_id": "2133101431217701110",
+      "created_at": "2026-12-16T07:26:26.000Z",
+      "edit_history_tweet_ids": [
+       "2133101431217701110"
+      ],
+      "id": "2133101431217701110",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 1004,
+       "like_count": 13,
+       "quote_count": 0,
+       "reply_count": 8,
+       "retweet_count": 1
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/HDDay6Yzm2",
+      "url": "https://x.com/mr_nirajkumar07/status/2133101431217701110"
+     },
+     {
+      "author_id": "1867830843039002625",
+      "conversation_id": "2132705754385940605",
+      "created_at": "2026-12-15T05:14:10.000Z",
+      "edit_history_tweet_ids": [
+       "2132705754385940605"
+      ],
+      "id": "2132705754385940605",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 2,
+       "impression_count": 275,
+       "like_count": 34,
+       "quote_count": 0,
+       "reply_count": 9,
+       "retweet_count": 16
+      },
+      "text": "Anyone can earn $5,000/month with an AI side hustle, working 60 minutes a day!\n\nI’m sharing my beginner-friendly guide to help you. It’s free today only (normally $189).\n\nLike + comment \"GUIDE\" &amp; I'll DM it to you.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/9ykcQiFzr8",
+      "url": "https://x.com/nahidhasanai/status/2132705754385940605"
+     },
+     {
+      "author_id": "1736246905892671488",
+      "conversation_id": "2132895278139425038",
+      "created_at": "2026-12-15T17:47:16.000Z",
+      "edit_history_tweet_ids": [
+       "2132895278139425038"
+      ],
+      "id": "2132895278139425038",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $9500/month with just ChatGPT, a laptop, an internet connection, and 60 mins a day.\n\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike + comment \"AI\" & I'll send you my detailed guide for FREE.\n\nMust follow me to get the DM.\n\nFREE for 48 hours.\nQ"
+      },
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 1046,
+       "like_count": 13,
+       "quote_count": 0,
+       "reply_count": 6,
+       "retweet_count": 3
+      },
+      "text": "You can earn $9500/month with just ChatGPT, a laptop, an internet connection, and 60 mins a day.\n\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike + comment \"AI\" &amp; I'll send you my detailed guide for FREE.\n\nMust follow me to get the DM.\n\nFREE for 48",
+      "url": "https://x.com/konig0000/status/2132895278139425038"
+     },
+     {
+      "author_id": "323506510",
+      "conversation_id": "2132856998999752936",
+      "created_at": "2026-12-15T15:15:09.000Z",
+      "edit_history_tweet_ids": [
+       "2132856998999752936"
+      ],
+      "id": "2132856998999752936",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $9500/month with just ChatGPT, a laptop, an internet connection, and 60 mins a day.\n\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike + comment \"AI\" & I'll send you my detailed guide for FREE.\n\nMust follow me to get the DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 701,
+       "impression_count": 276029,
+       "like_count": 2018,
+       "quote_count": 9,
+       "reply_count": 2422,
+       "retweet_count": 117
+      },
+      "text": "You can earn $9500/month with just ChatGPT, a laptop, an internet connection, and 60 mins a day.\n\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike + comment \"AI\" &amp; I'll send you my detailed guide for FREE.\n\nMust follow me to get the DM.\n\nFREE for 48 https://t.co/0KPbvYSQnK",
+      "url": "https://x.com/AndrewBolis/status/2132856998999752936"
+     },
+     {
+      "author_id": "1768047738204422146",
+      "conversation_id": "2132717685096214924",
+      "created_at": "2026-12-15T06:01:34.000Z",
+      "edit_history_tweet_ids": [
+       "2132717685096214924"
+      ],
+      "id": "2132717685096214924",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 14,
+       "impression_count": 1890,
+       "like_count": 43,
+       "quote_count": 0,
+       "reply_count": 39,
+       "retweet_count": 25
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/KKIrR9NXDI",
+      "url": "https://x.com/tec_sany/status/2132717685096214924"
+     },
+     {
+      "author_id": "2026583706400600067",
+      "conversation_id": "2132862503705362938",
+      "created_at": "2026-12-15T15:37:02.000Z",
+      "edit_history_tweet_ids": [
+       "2132862503705362938"
+      ],
+      "id": "2132862503705362938",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $9500/month with just ChatGPT, a laptop, an internet connection, and 60 mins a day.\n\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike + comment \"AI\" & I'll send you my detailed guide for FREE.\n\nMust follow me to get the DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 0,
+       "impression_count": 47,
+       "like_count": 0,
+       "quote_count": 0,
+       "reply_count": 0,
+       "retweet_count": 0
+      },
+      "text": "You can earn $9500/month with just ChatGPT, a laptop, an internet connection, and 60 mins a day.\n\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike + comment \"AI\" &amp; I'll send you my detailed guide for FREE.\n\nMust follow me to get the DM.\n\nFREE for 48 https://t.co/IMk4On3raO",
+      "url": "https://x.com/Riyajul_islams/status/2132862503705362938"
+     },
+     {
+      "author_id": "1915405635346456577",
+      "conversation_id": "2132872678256292089",
+      "created_at": "2026-12-15T16:17:28.000Z",
+      "edit_history_tweet_ids": [
+       "2132872678256292089"
+      ],
+      "id": "2132872678256292089",
+      "lang": "en",
+      "note_tweet": {
+       "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” & I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE for 48 hours."
+      },
+      "public_metrics": {
+       "bookmark_count": 4,
+       "impression_count": 2564,
+       "like_count": 18,
+       "quote_count": 0,
+       "reply_count": 28,
+       "retweet_count": 2
+      },
+      "text": "You can earn $10,000 a month if you have ChatGPT, a laptop, internet access, and 60 mins daily.\n\nI usually charge $91 for this guide, but today you get it for FREE.\n\nLike + comment “AI” &amp; I’ll send you my beginner-friendly guide for FREE.\n\nMust follow me to get guide in DM.\n\nFREE https://t.co/43X9TT2xUX",
+      "url": "https://x.com/Shubhambais05/status/2132872678256292089"
+     },
+     {
+      "author_id": "2025244700568170496",
+      "conversation_id": "2132693901156995541",
+      "created_at": "2026-12-15T04:27:04.000Z",
+      "edit_history_tweet_ids": [
+       "2132693901156995541"
+      ],
+      "id": "2132693901156995541",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 28,
+       "impression_count": 3335,
+       "like_count": 92,
+       "quote_count": 1,
+       "reply_count": 126,
+       "retweet_count": 46
+      },
+      "text": "I'm deleting this soon because it's lowkey a formula to PRINT MONEY.\n\nAI SIDE HUSTLE.\n\nYou can earn $15,000 working just a few hours a week from anywhere in the world.\n\nComment 'Hustle' and I will DM it to you for FREE\n\nMust follow me to get guide in DMs\n\nFREE for 48 hours https://t.co/sbN9zfx9gf",
+      "url": "https://x.com/Amelia_With_Ai/status/2132693901156995541"
+     },
+     {
+      "author_id": "2024157367341129728",
+      "conversation_id": "2132865065892372808",
+      "created_at": "2026-12-15T15:47:13.000Z",
+      "edit_history_tweet_ids": [
+       "2132865065892372808"
+      ],
+      "id": "2132865065892372808",
+      "lang": "en",
+      "public_metrics": {
+       "bookmark_count": 1,
+       "impression_count": 306,
+       "like_count": 32,
+       "quote_count": 0,
+       "reply_count": 5,
+       "retweet_count": 26
+      },
+      "text": "You can earn $9500/month with just ChatGPT,a laptop, an internet connection,and 60 mins a day.\n\nI'd normally charge $89 for this guide, but today you get it for Free.\n\nLike+comment \"AI\" &amp; I'll send you my detailed guide for FREE.\n\nMust follow me to get the DM.\n\nFREE for 48 hours. https://t.co/sJV9L6z12a",
+      "url": "https://x.com/AiRohet56267/status/2132865065892372808"
+     }
+    ],
+    "includes": {
+     "users": [
+      {
+       "description": "✨ROCKNROLL PRIESTESS✨♏️♑️♉️\nAstrologer, Mystic, Singer/ Musician 🎤🎉 2027 ASTRO WEBINAR | ALL 12 SIGNS - OUT NOW! 🎉 ⬇️",
+       "id": "4222123335",
+       "name": "MEG MOONBEAM ♏️♑️♉️",
+       "url": "https://t.co/GM2vZPRbS1",
+       "username": "megmoonbeam_",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Sharing who you are just got easier! The only digital link you'll ever need.",
+       "id": "2105930337020993536",
+       "name": "KonnektMi",
+       "url": "https://t.co/LODuj4DtyF",
+       "username": "konnektmi_",
+       "verified_type": "none"
+      },
+      {
+       "description": "Your fat is a debt. Pay it off with every meal. £1 = 1 calorie. Nothing's off limits, it just has a price. UK takeaways built in. Get your debt-free date ↓",
+       "id": "2130981586925395968",
+       "name": "Payoff",
+       "url": "https://t.co/d8wrSeA0WO",
+       "username": "getpayoffapp",
+       "verified_type": "none"
+      },
+      {
+       "description": "Know what's filling your Mac. ",
+       "id": "2097353215218176000",
+       "name": "Slane",
+       "url": "https://t.co/CWg93cXkyc",
+       "username": "useslane",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Al lnnovation & the Future of lntel.💥 Bridging creativity & code. #Al #Tech #Future .📩airohet90@gmail.com",
+       "id": "2024157367341129728",
+       "name": "AiRohet",
+       "url": "",
+       "username": "AiRohet56267",
+       "verified_type": "none"
+      },
+      {
+       "description": "AI & Tech Strategist || Empowering Businesses with Cutting-Edge AI Solutions || Professional Ghostwriter\n|| 📩 mdnashidislam6@gmail.com",
+       "id": "2022997560802312192",
+       "name": "Nahid",
+       "url": "",
+       "username": "nahid_tech",
+       "verified_type": "blue"
+      },
+      {
+       "description": "",
+       "id": "2126697948608385024",
+       "name": "SteerCamp",
+       "url": "",
+       "username": "steercamp",
+       "verified_type": "none"
+      },
+      {
+       "description": "AI Creator & Content Strategist 🤖\nMaking AI simple, useful & actionable.\nBrand Partnerships | Global Collaborations ↓DM\nshubhamsinghbais143@gmail.com",
+       "id": "1915405635346456577",
+       "name": "Shubham Singh",
+       "url": "https://t.co/ti5grPI4ts",
+       "username": "Shubhambais05",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Building personal brands on Twitter for Founders & CEOs | AI & Web Dev || 📩 DM me for collaboration. jamesbond857728@gmail.com",
+       "id": "1806009855825813508",
+       "name": "James Bond",
+       "url": "",
+       "username": "james_bonds0",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Making Artificial Intelligence simple, practical, and accessible for everyone",
+       "id": "2007824011091468288",
+       "name": "Aura Ai",
+       "url": "",
+       "username": "Auraai20",
+       "verified_type": "none"
+      },
+      {
+       "description": "🇺🇸 AI Explorer 🤖\nAI Tools • Tech • No-Code\nHelping Creators Grow with AI 🚀\n\n📩 alexcoder333@gmail.com📩",
+       "id": "2106790918338875392",
+       "name": "ＡＬＥＸ ＣＯＤＥＲ",
+       "url": "https://t.co/SHz4encfQF",
+       "username": "AlexAI_Coder",
+       "verified_type": "none"
+      },
+      {
+       "description": "Emerging Tech & AI Specialist | Sharing research, tools & trends | Collab: colewhitmanai@gmail.com 📩",
+       "id": "1962607185546145792",
+       "name": "Cole Whitman",
+       "url": "",
+       "username": "WhitmanXAI",
+       "verified_type": "blue"
+      },
+      {
+       "description": "AI & Tech Creator 🤖 | 80K+ X Audience\nFounder, NS GROUP OF INDIA\n50+ Creator Network | Personal Branding\nDM for Collabs & Business.",
+       "id": "1841941681622679552",
+       "name": "Niraj Vishwakarma",
+       "url": "",
+       "username": "mr_nirajkumar07",
+       "verified_type": "blue"
+      },
+      {
+       "description": "Exploring AI & Tech 🤖\nSharing useful AI tools, tips and practical insights.\nFollow for daily AI updates.\n\nLinkedin: https://t.co/irjSyVyEe5",
+       "id": "1867830843039002625",
+       "name": "Md Nahid Hasan",
+       "url": "https://t.co/rk0utcHv8D",
+       "username": "nahidhasanai",
+       "verified_type": "blue"
+      },
+      {
+       "description": "part-time writer\nDM for Collab / paid promotion\n\ncreator | gentleman",
+       "id": "1736246905892671488",
+       "name": "kyros",
+       "url": "",
+       "username": "konig0000",
+       "verified_type": "blue"
+      },
+      {
+       "description": "AI & Marketing Consultant 📢 Former CMO 📒 Get My Free Guides: https://t.co/UjSQZDlQ3N  📧 biz@abdigital.cc ➡️ Follow for AI & business growth tips",
+       "id": "323506510",
+       "name": "Andrew Bolis",
+       "url": "https://t.co/q58vcup3L8",
+       "username": "AndrewBolis",
+       "verified_type": "blue"
+      },
+      {
+       "description": "AI & Web Tech | Sharing the best AI tools & tech trends | Helping creators build build with AI | DM or Mail for collabs 📩 tech.sanyy@gmail.com HIGGS-QLGIA",
+       "id": "1768047738204422146",
+       "name": "Md. Robius Sany",
+       "url": "https://t.co/Dge3k8TbR8",
+       "username": "tec_sany",
+       "verified_type": "blue"
+      },
+      {
+       "description": "AI Creator | Daily AI tools, No-Code apps & productivity hacks | Exploring tech that saves time & makes money | Open for partnerships",
+       "id": "2026583706400600067",
+       "name": "Riyajul islams",
+       "url": "",
+       "username": "Riyajul_islams",
+       "verified_type": "blue"
+      },
+      {
+       "description": "AI & Web Dev Enthusiast | Personal Branding | Ghost-writing | AI | Tech | News | DM or Mail for Paid Promotion ✉️ ameliabrooks.ai@gmail.com",
+       "id": "2025244700568170496",
+       "name": "Amelia Brooks",
+       "url": "",
+       "username": "Amelia_With_Ai",
+       "verified_type": "blue"
+      }
+     ]
+    },
+    "meta": {
+     "newest_id": "2133161933675041239",
+     "next_token": "b26v89c19zqg8o3juzrvizhesr6pl9d181t0khgrkpdod",
+     "oldest_id": "2131037934748827692",
+     "result_count": 25
+    }
+   }
+  }
+ ]
+}
