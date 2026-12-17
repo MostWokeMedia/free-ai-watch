@@ -207,6 +207,15 @@
    "evidence": "X profile https://x.com/hedra_labs website field links to https://www.hedra.com/ (checked 2026-10-14 via x get_users_by_usernames)",
    "evidence_url": "https://www.hedra.com/",
    "checked": "2026-10-14"
+  },
+  {
+   "handle": "TapNow_AI",
+   "tool": "TapNow",
+   "role": "official_account",
+   "x_verified_type": "business",
+   "evidence": "X profile https://x.com/TapNow_AI website field links to http://tapnow.ai/en (resolves to https://www.tapnow.ai/, titled 'TapNow｜Your Creative OS'); business-verified, ~21.7k followers; found via discovery_broad (checked 2026-12-17 via x get_users_by_usernames)",
+   "evidence_url": "https://tapnow.ai",
+   "checked": "2026-12-17"
   }
  ],
  "people": [],
@@ -217,7 +226,7 @@
   },
   {
    "handle": "GroqInc",
-   "reason": "148 followers, no bio/link \u2014 not clearly official"
+   "reason": "148 followers, no bio/link — not clearly official"
   },
   {
    "handle": "groqcloud",

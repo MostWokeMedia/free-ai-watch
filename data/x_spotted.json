@@ -1,5 +1,27 @@
 [
  {
+  "post_id": "2133439055249752466",
+  "url": "https://x.com/higgsfield_ai/status/2133439055249752466",
+  "author": "@higgsfield_ai",
+  "author_evidence": "https://higgsfield.ai",
+  "tool": "Higgsfield",
+  "type": "promo_time_limited",
+  "offer": "Muse Video 2 from Meta is live on Higgsfield at 64% off.",
+  "discount_pct": 64,
+  "comment_keyword": null,
+  "posted_at": "2026-12-17T05:48:02.000Z",
+  "deadline": null,
+  "deadline_basis": null,
+  "metrics": {
+   "like_count": 152,
+   "reply_count": 21,
+   "retweet_count": 22,
+   "impression_count": 14007
+  },
+  "status": "unverified",
+  "first_seen": "2026-12-17"
+ },
+ {
   "post_id": "2133128956073120079",
   "url": "https://x.com/Kling_ai/status/2133128956073120079",
   "author": "@Kling_ai",
@@ -20,6 +42,28 @@
   },
   "status": "unverified",
   "first_seen": "2026-12-16"
+ },
+ {
+  "post_id": "2131026963431047423",
+  "url": "https://x.com/TapNow_AI/status/2131026963431047423",
+  "author": "@TapNow_AI",
+  "author_evidence": "https://tapnow.ai",
+  "tool": "TapNow",
+  "type": "promo_time_limited",
+  "offer": "🤩 Limited-Time Offer on TapNow!",
+  "discount_pct": null,
+  "comment_keyword": null,
+  "posted_at": "2026-12-10T14:03:15.000Z",
+  "deadline": null,
+  "deadline_basis": null,
+  "metrics": {
+   "like_count": 151,
+   "reply_count": 8,
+   "retweet_count": 4,
+   "impression_count": 13954
+  },
+  "status": "unverified",
+  "first_seen": "2026-12-17"
  },
  {
   "post_id": "2128973830400233791",
