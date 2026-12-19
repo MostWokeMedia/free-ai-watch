@@ -1,5 +1,71 @@
 [
  {
+  "post_id": "2134061469360963899",
+  "url": "https://x.com/krea_ai/status/2134061469360963899",
+  "author": "@krea_ai",
+  "author_evidence": "http://krea.ai",
+  "tool": "Krea",
+  "type": "promo_time_limited",
+  "offer": "enjoy 70% discount on yearly max plans for a limited time only.",
+  "discount_pct": null,
+  "comment_keyword": null,
+  "posted_at": "2026-12-18T23:01:17.000Z",
+  "deadline": null,
+  "deadline_basis": null,
+  "metrics": {
+   "like_count": 66,
+   "reply_count": 6,
+   "retweet_count": 6,
+   "impression_count": 3969
+  },
+  "status": "unverified",
+  "first_seen": "2026-12-19"
+ },
+ {
+  "post_id": "2133983780285423931",
+  "url": "https://x.com/pika_labs/status/2133983780285423931",
+  "author": "@pika_labs",
+  "author_evidence": "https://pika.art",
+  "tool": "Pika",
+  "type": "promo_time_limited",
+  "offer": "Up to 66% off during our Holiday Sale.",
+  "discount_pct": 66,
+  "comment_keyword": null,
+  "posted_at": "2026-12-18T17:52:35.000Z",
+  "deadline": null,
+  "deadline_basis": null,
+  "metrics": {
+   "like_count": 72,
+   "reply_count": 14,
+   "retweet_count": 9,
+   "impression_count": 4603
+  },
+  "status": "unverified",
+  "first_seen": "2026-12-19"
+ },
+ {
+  "post_id": "2133914692888453517",
+  "url": "https://x.com/higgsfield/status/2133914692888453517",
+  "author": "@higgsfield",
+  "author_evidence": "https://higgsfield.ai/s/general-higgsfield-IdlJnW",
+  "tool": "Higgsfield",
+  "type": "promo_time_limited",
+  "offer": "Seedance 2.6 and 2.6 Flash at 50% off are available now on Higgsfield in select regions.",
+  "discount_pct": 50,
+  "comment_keyword": null,
+  "posted_at": "2026-12-18T13:18:03.000Z",
+  "deadline": null,
+  "deadline_basis": null,
+  "metrics": {
+   "like_count": 1158,
+   "reply_count": 115,
+   "retweet_count": 377,
+   "impression_count": 96941
+  },
+  "status": "unverified",
+  "first_seen": "2026-12-19"
+ },
+ {
   "post_id": "2133439055249752466",
   "url": "https://x.com/higgsfield_ai/status/2133439055249752466",
   "author": "@higgsfield_ai",
