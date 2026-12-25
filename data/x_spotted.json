@@ -1,5 +1,27 @@
 [
  {
+  "post_id": "2136135141387087984",
+  "url": "https://x.com/higgsfield_ai/status/2136135141387087984",
+  "author": "@higgsfield_ai",
+  "author_evidence": "https://higgsfield.ai",
+  "tool": "Higgsfield",
+  "type": "promo_time_limited",
+  "offer": "Up to 55% off API models, at the lowest prices on the market.",
+  "discount_pct": 55,
+  "comment_keyword": null,
+  "posted_at": "2026-12-24T16:21:19.000Z",
+  "deadline": "2027-01-01T23:59:00Z",
+  "deadline_basis": "until January 1",
+  "metrics": {
+   "like_count": 235,
+   "reply_count": 41,
+   "retweet_count": 56,
+   "impression_count": 29286
+  },
+  "status": "unverified",
+  "first_seen": "2026-12-25"
+ },
+ {
   "post_id": "2135831565741822300",
   "url": "https://x.com/krea_ai/status/2135831565741822300",
   "author": "@krea_ai",
@@ -105,28 +127,6 @@
    "reply_count": 21,
    "retweet_count": 22,
    "impression_count": 14007
-  },
-  "status": "unverified",
-  "first_seen": "2026-12-17"
- },
- {
-  "post_id": "2131026963431047423",
-  "url": "https://x.com/TapNow_AI/status/2131026963431047423",
-  "author": "@TapNow_AI",
-  "author_evidence": "https://tapnow.ai",
-  "tool": "TapNow",
-  "type": "promo_time_limited",
-  "offer": "🤩 Limited-Time Offer on TapNow!",
-  "discount_pct": null,
-  "comment_keyword": null,
-  "posted_at": "2026-12-10T14:03:15.000Z",
-  "deadline": null,
-  "deadline_basis": null,
-  "metrics": {
-   "like_count": 151,
-   "reply_count": 8,
-   "retweet_count": 4,
-   "impression_count": 13954
   },
   "status": "unverified",
   "first_seen": "2026-12-17"
