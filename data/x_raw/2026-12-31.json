@@ -1,0 +1,1255 @@
+{
+  "fetched_at": "2026-12-31T12:08:12.838Z",
+  "results": [
+    {
+      "name": "official_time_limited",
+      "response": {
+        "data": [
+          {
+            "author_id": "1895453094361890816",
+            "created_at": "2026-12-29T22:11:25.000Z",
+            "edit_history_tweet_ids": [
+              "2138035185526751415"
+            ],
+            "id": "2138035185526751415",
+            "lang": "en",
+            "public_metrics": {
+              "bookmark_count": 950,
+              "impression_count": 167736,
+              "like_count": 1550,
+              "quote_count": 85,
+              "reply_count": 216,
+              "retweet_count": 373
+            },
+            "text": "The $500,000 Higgsfield Animation Contest is live.\n\nThis time, we might fund the sequel.\n\n&gt; 25 cash awards, $150,000 for 1st place\n&gt; 3–20 minutes, any animation style\n&gt; Unlimited entries\n\nYou have 4 weeks, starting now. https://t.co/WSb2Nd05Gj",
+            "url": "https://x.com/higgsfield/status/2138035185526751415"
+          },
+          {
+            "author_id": "1895453094361890816",
+            "created_at": "2026-12-27T21:18:16.000Z",
+            "edit_history_tweet_ids": [
+              "2137297035049189542"
+            ],
+            "id": "2137297035049189542",
+            "lang": "en",
+            "public_metrics": {
+              "bookmark_count": 307,
+              "impression_count": 96038,
+              "like_count": 1007,
+              "quote_count": 40,
+              "reply_count": 139,
+              "retweet_count": 304
+            },
+            "text": "Introducing Higgsfield Genkai.\n\nTurn any video into anime.\n\n&gt; Dozens of anime styles\n&gt; Your own characters and locations\n&gt; New camera angles and impact frames\n\nTry it on Higgsfield, free for new users in select countries.\n\nOr type /genkai in Claude with Higgsfield MCP. https://t.co/3dVwwyp5b6",
+            "url": "https://x.com/higgsfield/status/2137297035049189542"
+          },
+          {
+            "author_id": "1712267009483022336",
+            "created_at": "2026-12-24T16:21:19.000Z",
+            "edit_history_tweet_ids": [
+              "2136135141387087984"
+            ],
+            "id": "2136135141387087984",
+            "lang": "en",
+            "public_metrics": {
+              "bookmark_count": 82,
+              "impression_count": 46213,
+              "like_count": 324,
+              "quote_count": 5,
+              "reply_count": 80,
+              "retweet_count": 99
+            },
+            "text": "Higgsfield API Christmas Sale! 🎄\n\nUp to 55% off API models, at the lowest prices on the market.\n\nHappy Wan: 55% off\nMuse Video 2.0: 50% off\nSeedance 2.6: 30% off\nKling 4.5 Preview: 30% off\n\nLive now until January 1. https://t.co/QPcDTMTvTO",
+            "url": "https://x.com/higgsfield_ai/status/2136135141387087984"
+          },
+          {
+            "author_id": "366289783",
+            "created_at": "2026-12-24T00:32:02.000Z",
+            "edit_history_tweet_ids": [
+              "2135896244182831264"
+            ],
+            "id": "2135896244182831264",
+            "lang": "en",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 10245,
+              "like_count": 47,
+              "quote_count": 1,
+              "reply_count": 10,
+              "retweet_count": 3
+            },
+            "text": "Log off for the holidays. Let Replit handle it.",
+            "url": "https://x.com/Replit/status/2135896244182831264"
+          },
+          {
+            "author_id": "1712267009483022336",
+            "created_at": "2026-12-23T22:01:19.000Z",
+            "edit_history_tweet_ids": [
+              "2135858316962361745"
+            ],
+            "id": "2135858316962361745",
+            "lang": "en",
+            "note_tweet": {
+              "text": "The Arena Zero Contest is live.\n\nMake a 5-15 minute episode set in the world of Arena Zero and compete for $50,000 and 1,500,000 credits.\n\n> Grand Prix: $50,000 and the Road to Higgsfield Originals with an unlimited credits grant\n> 1st, 2nd and 3rd place: 300,000 credits each\n> 12 more winners: 50,000 credits each\n> Asset pack and official lore to build from\n\nSubmissions close January 5. The contest starts now."
+            },
+            "public_metrics": {
+              "bookmark_count": 133,
+              "impression_count": 45494,
+              "like_count": 456,
+              "quote_count": 15,
+              "reply_count": 37,
+              "retweet_count": 229
+            },
+            "text": "The Arena Zero Contest is live.\n\nMake a 5-15 minute episode set in the world of Arena Zero and compete for $50,000 and 1,500,000 credits.\n\n&gt; Grand Prix: $50,000 and the Road to Higgsfield Originals with an unlimited credits grant\n&gt; 1st, 2nd and 3rd place: 300,000 credits each\n&gt; https://t.co/bCPq6wBK62",
+            "url": "https://x.com/higgsfield_ai/status/2135858316962361745"
+          },
+          {
+            "author_id": "1504221988814049289",
+            "created_at": "2026-12-23T20:15:01.000Z",
+            "edit_history_tweet_ids": [
+              "2135831565741822300"
+            ],
+            "id": "2135831565741822300",
+            "lang": "en",
+            "public_metrics": {
+              "bookmark_count": 18,
+              "impression_count": 7613,
+              "like_count": 99,
+              "quote_count": 4,
+              "reply_count": 32,
+              "retweet_count": 5
+            },
+            "text": "introducing the Krea Christmas sale.\n\n• 75% less for Seedance 2.6\n\n• 62% less for Nano Banana 3\n\n• 45% less for Kling 4.5\n\nplus 7 days of unlimited Nano Banana 3 and Kling Image 4 on new Pro and Max plans 👇 https://t.co/eg6ofDywyM",
+            "url": "https://x.com/krea_ai/status/2135831565741822300"
+          },
+          {
+            "author_id": "1895453094361890816",
+            "created_at": "2026-12-23T15:39:20.000Z",
+            "edit_history_tweet_ids": [
+              "2135762188380045558"
+            ],
+            "id": "2135762188380045558",
+            "lang": "en",
+            "note_tweet": {
+              "entities": {
+                "mentions": [
+                  {
+                    "end": 116,
+                    "id": "359873061",
+                    "start": 102,
+                    "username": "epidemicsound"
+                  }
+                ]
+              },
+              "text": "Higgsfield MCP x Epidemic Sound\n\nClaude Opus 5.6 now adds sound effects to your videos, straight from @epidemicsound library.\n\nConnect Higgsfield MCP, drop a clip into Claude and type /sfx.\n\n> Matching sound effects, in sync\n> Stem layers: audio, SFX and foley on separate tracks\n> Export as an editable timeline\n\nNo Epidemic Sound subscription needed. Free for Higgsfield MCP users."
+            },
+            "public_metrics": {
+              "bookmark_count": 331,
+              "impression_count": 114096,
+              "like_count": 993,
+              "quote_count": 25,
+              "reply_count": 151,
+              "retweet_count": 366
+            },
+            "text": "Higgsfield MCP x Epidemic Sound\n\nClaude Opus 5.6 now adds sound effects to your videos, straight from @epidemicsound library.\n\nConnect Higgsfield MCP, drop a clip into Claude and type /sfx.\n\n&gt; Matching sound effects, in sync\n&gt; Stem layers: audio, SFX and foley on separate tracks https://t.co/031SpvDOq9",
+            "url": "https://x.com/higgsfield/status/2135762188380045558"
+          },
+          {
+            "author_id": "1650159466032271360",
+            "created_at": "2026-12-21T21:07:54.000Z",
+            "edit_history_tweet_ids": [
+              "2135120095362072903"
+            ],
+            "id": "2135120095362072903",
+            "lang": "en",
+            "public_metrics": {
+              "bookmark_count": 5,
+              "impression_count": 5557,
+              "like_count": 67,
+              "quote_count": 2,
+              "reply_count": 22,
+              "retweet_count": 3
+            },
+            "text": "Actual footage of our team this week.\n\nCheck out all the new models on Pika: HappyWan4K, Seedance 2.6, Muse Video 2, Tripo H3.5, Seed 3D 3.0, and Meshy 7.5. https://t.co/5MlueRY3xy",
+            "url": "https://x.com/pika_labs/status/2135120095362072903"
+          }
+        ],
+        "includes": {
+          "users": [
+            {
+              "description": "The AI-native creative suite",
+              "id": "1895453094361890816",
+              "name": "Higgsfield AI 🧩",
+              "url": "https://t.co/BP9sfWmDW4",
+              "username": "higgsfield",
+              "verified_type": "business"
+            },
+            {
+              "description": "The AI-native creative suite",
+              "id": "1712267009483022336",
+              "name": "Higgsfield AI 🧩",
+              "url": "https://t.co/uJcxvH8C1T",
+              "username": "higgsfield_ai",
+              "verified_type": "business"
+            },
+            {
+              "description": "At a Self-Driving Company, people set direction. Agents execute the work. Bring Replit to your business so you can ship more, faster.",
+              "id": "366289783",
+              "name": "Replit ⠕",
+              "url": "https://t.co/2pVzkujPGx",
+              "username": "Replit",
+              "verified_type": "business"
+            },
+            {
+              "description": "delightful creative tools with AI inside – we're hiring! https://t.co/mWn3JiDT0n",
+              "id": "1504221988814049289",
+              "name": "Krea",
+              "url": "https://t.co/QRXqASFGhA",
+              "username": "krea_ai",
+              "verified_type": "business"
+            },
+            {
+              "description": "Building AI for the future of creative work.",
+              "id": "1650159466032271360",
+              "name": "Pika",
+              "url": "https://t.co/G5bjmrMQsx",
+              "username": "pika_labs",
+              "verified_type": "business"
+            }
+          ]
+        },
+        "meta": {
+          "newest_id": "2138035185526751415",
+          "next_token": "b26v89c19zqg8o3juzrx7o1lj7hvoyvmgjt7hm93qxim5",
+          "oldest_id": "2135120095362072903",
+          "result_count": 8
+        }
+      }
+    },
+    {
+      "name": "official_time_limited_page2",
+      "response": {
+        "meta": {
+          "result_count": 0
+        }
+      }
+    },
+    {
+      "name": "official_engagement_gated",
+      "response": {
+        "data": [
+          {
+            "author_id": "1895453094361890816",
+            "created_at": "2026-12-23T15:39:20.000Z",
+            "edit_history_tweet_ids": [
+              "2135762188380045558"
+            ],
+            "id": "2135762188380045558",
+            "lang": "en",
+            "note_tweet": {
+              "entities": {
+                "mentions": [
+                  {
+                    "end": 116,
+                    "id": "359873061",
+                    "start": 102,
+                    "username": "epidemicsound"
+                  }
+                ]
+              },
+              "text": "Higgsfield MCP x Epidemic Sound\n\nClaude Opus 5.6 now adds sound effects to your videos, straight from @epidemicsound library.\n\nConnect Higgsfield MCP, drop a clip into Claude and type /sfx.\n\n> Matching sound effects, in sync\n> Stem layers: audio, SFX and foley on separate tracks\n> Export as an editable timeline\n\nNo Epidemic Sound subscription needed. Free for Higgsfield MCP users."
+            },
+            "public_metrics": {
+              "bookmark_count": 331,
+              "impression_count": 114096,
+              "like_count": 993,
+              "quote_count": 25,
+              "reply_count": 151,
+              "retweet_count": 366
+            },
+            "text": "Higgsfield MCP x Epidemic Sound\n\nClaude Opus 5.6 now adds sound effects to your videos, straight from @epidemicsound library.\n\nConnect Higgsfield MCP, drop a clip into Claude and type /sfx.\n\n&gt; Matching sound effects, in sync\n&gt; Stem layers: audio, SFX and foley on separate tracks https://t.co/031SpvDOq9",
+            "url": "https://x.com/higgsfield/status/2135762188380045558"
+          },
+          {
+            "article": {
+              "title": "How to make movies with Claude and OpenRouter"
+            },
+            "author_id": "1681349314797240320",
+            "created_at": "2026-12-23T15:02:00.000Z",
+            "edit_history_tweet_ids": [
+              "2135752791746547870"
+            ],
+            "id": "2135752791746547870",
+            "lang": "zxx",
+            "public_metrics": {
+              "bookmark_count": 73,
+              "impression_count": 10464,
+              "like_count": 63,
+              "quote_count": 2,
+              "reply_count": 8,
+              "retweet_count": 6
+            },
+            "text": "https://t.co/F3QXHyvuKt",
+            "url": "https://x.com/OpenRouter/status/2135752791746547870"
+          }
+        ],
+        "includes": {
+          "users": [
+            {
+              "description": "The AI-native creative suite",
+              "id": "1895453094361890816",
+              "name": "Higgsfield AI 🧩",
+              "url": "https://t.co/BP9sfWmDW4",
+              "username": "higgsfield",
+              "verified_type": "business"
+            },
+            {
+              "description": "The unified interface for LLMs. 400+ models (incl. 50+ free), the best prices, explorable data, private chat, & a unified API. https://t.co/qJG5mKrQ6j",
+              "id": "1681349314797240320",
+              "name": "OpenRouter",
+              "url": "https://t.co/o0u65kcJeL",
+              "username": "OpenRouter",
+              "verified_type": "business"
+            }
+          ]
+        },
+        "meta": {
+          "newest_id": "2135762188380045558",
+          "next_token": "b26v89c19zqg8o3juzrx80uuvk4io5l4i17hdbxh3ue0t",
+          "oldest_id": "2135752791746547870",
+          "result_count": 2
+        }
+      }
+    },
+    {
+      "name": "official_engagement_gated_page2",
+      "response": {
+        "meta": {
+          "result_count": 0
+        }
+      }
+    },
+    {
+      "name": "discovery_broad",
+      "response": {
+        "data": [
+          {
+            "author_id": "2986058858",
+            "created_at": "2026-12-28T15:00:52.000Z",
+            "edit_history_tweet_ids": [
+              "2137564444603433006"
+            ],
+            "id": "2137564444603433006",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 19,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "Without a clear story about what is going on in your back, you start to fear movement. Then you take things off your bucket list.\n\nFrom a lesson in the FixYourOwnBack app. Free for 7 days.\n\n#backpain #lowbackpain #sciatica https://t.co/17Nx4iPhM6",
+            "url": "https://x.com/drphillipsnell/status/2137564444603433006"
+          },
+          {
+            "author_id": "2097426289770778624",
+            "created_at": "2026-12-26T20:00:02.000Z",
+            "edit_history_tweet_ids": [
+              "2136914955953717292"
+            ],
+            "id": "2136914955953717292",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "AI Front Desk for small offices | ProDesk AI\n\nOur AI Front Desk for small offices takes the phone off your plate.\n\nTry it free for 7 days — 30 minutes, no credit card, no contracts.\n\nVisit https://t.co/2pCmVOpBZ2\n#aireceptionist #answeringservice https://t.co/sqOGKmgSih",
+            "url": "https://x.com/GetProDeskAI/status/2136914955953717292"
+          },
+          {
+            "author_id": "2083184792602906624",
+            "created_at": "2026-12-26T11:06:00.000Z",
+            "edit_history_tweet_ids": [
+              "2136780563042492921"
+            ],
+            "id": "2136780563042492921",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 66,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "Seven Premier League games and a full Championship card today. First kick-off 12:30.\n\nAsk our app for a bet and it shows how often that kind of pick has landed before you add it.\n\nTry it free for 7 days. No card needed. Link in bio.\n\n18+ | https://t.co/HIbthW7KtK | Gamble https://t.co/j1YU6Beqsk",
+            "url": "https://x.com/Jfootyalerts/status/2136780563042492921"
+          },
+          {
+            "author_id": "2986058858",
+            "created_at": "2026-12-29T15:03:43.000Z",
+            "edit_history_tweet_ids": [
+              "2137927552471609588"
+            ],
+            "id": "2137927552471609588",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 28,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "At the end of a first 60-minute visit in my clinic, people typically lift a 35-pound kettlebell off the floor with a deadlift pattern.\n\nFrom a lesson in the FixYourOwnBack app. Free for 7 days.\n\nFree app: link in profile\n\n#backpain #lowbackpain #sciatica https://t.co/fe28jHSRT7",
+            "url": "https://x.com/drphillipsnell/status/2137927552471609588"
+          },
+          {
+            "author_id": "2134069972091441152",
+            "created_at": "2026-12-24T18:02:38.000Z",
+            "edit_history_tweet_ids": [
+              "2136160635738038610"
+            ],
+            "id": "2136160635738038610",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 1,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "Friday's an 8, so Mike asks for the day off. A 2 means keep the PTO. An 8 means ask.\n\nYour own 7-day report is free for 7 days, no credit card: https://t.co/MZWm9b6aLT\n\nAI-generated video. https://t.co/4BZqB98FG6",
+            "url": "https://x.com/skipperreport_/status/2136160635738038610"
+          },
+          {
+            "author_id": "1897432242273546240",
+            "created_at": "2026-12-29T14:08:24.000Z",
+            "edit_history_tweet_ids": [
+              "2137913631123575244"
+            ],
+            "id": "2137913631123575244",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 12,
+              "like_count": 1,
+              "quote_count": 0,
+              "reply_count": 2,
+              "retweet_count": 1
+            },
+            "text": "My app HealthOS isn't just for ticking off pills.\n\nAppointments, test results, vaccines and symptoms go in there too, for you and, with Pro, for the whole family.\n\nNo account, no ads, and I can't see your data. You can try the yearly plan free for 7 days. https://t.co/qOtzHOWwuI",
+            "url": "https://x.com/MarcNApps/status/2137913631123575244"
+          },
+          {
+            "author_id": "2132012886209724416",
+            "created_at": "2026-12-28T01:13:47.000Z",
+            "edit_history_tweet_ids": [
+              "2137356305090355599"
+            ],
+            "id": "2137356305090355599",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 8,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "Sunday night by the hearth, fire crackling and nowhere to be. Want to see the rest of tonight? Try my Fanvue free for 7 days, plus 30% off your first month for new subscribers: https://t.co/i55C8nR6Ew (AI-generated) #Northwoods https://t.co/1BRYWeep6n",
+            "url": "https://x.com/whitefox_woman/status/2137356305090355599"
+          },
+          {
+            "author_id": "2135939880970752000",
+            "created_at": "2026-12-24T13:31:19.000Z",
+            "edit_history_tweet_ids": [
+              "2136092357573677379"
+            ],
+            "id": "2136092357573677379",
+            "public_metrics": {
+              "bookmark_count": 1,
+              "impression_count": 41,
+              "like_count": 4,
+              "quote_count": 0,
+              "reply_count": 1,
+              "retweet_count": 2
+            },
+            "text": "ChatGPT + laptop + internet connection + 60 minutes a day = $379 a day\n\nI usually charge $89 for this guide, but today it's yours 100% free\n\nLike + comment \"AI\" and I'll send you my exclusive guide for FREE\n\nMust follow me to get the guide in your DMs\n\nFREE for 48 hours only https://t.co/S7P3nMX3u6",
+            "url": "https://x.com/TechSindicvr0/status/2136092357573677379"
+          },
+          {
+            "author_id": "2132012886209724416",
+            "created_at": "2026-12-29T01:14:45.000Z",
+            "edit_history_tweet_ids": [
+              "2137718935160037513"
+            ],
+            "id": "2137718935160037513",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 3,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "A fresh coat of lipstick makes even a snowy Monday evening feel like a special occasion. Want to join me for more cozy cabin moments? Try my Fanvue free for 7 days, plus 30% off your first month for new subscribers: https://t.co/i55C8nQyOY (AI-generated) #Northwoods https://t.co/uXPTjoQuPb",
+            "url": "https://x.com/whitefox_woman/status/2137718935160037513"
+          },
+          {
+            "author_id": "1998805643042684928",
+            "created_at": "2026-12-26T16:13:54.000Z",
+            "edit_history_tweet_ids": [
+              "2136858050581709144"
+            ],
+            "id": "2136858050581709144",
+            "public_metrics": {
+              "bookmark_count": 2,
+              "impression_count": 272,
+              "like_count": 20,
+              "quote_count": 0,
+              "reply_count": 6,
+              "retweet_count": 2
+            },
+            "text": "Anyone can earn $5,000/month with an AI side hustle, working 60 minutes a day!\n\nI’m sharing my beginner-friendly guide to help you. It’s free today only (normally $189).\n\nLike + comment \"GUIDE\" &amp; I'll DM it to you.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/ZG0aenFlI5",
+            "url": "https://x.com/Tech_Ehan/status/2136858050581709144"
+          },
+          {
+            "author_id": "1939658959235022848",
+            "created_at": "2026-12-26T14:34:47.000Z",
+            "edit_history_tweet_ids": [
+              "2136833104392450251"
+            ],
+            "id": "2136833104392450251",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 45,
+              "like_count": 1,
+              "quote_count": 0,
+              "reply_count": 1,
+              "retweet_count": 0
+            },
+            "text": "Anyone can earn $5,000/month with an AI side hustle, working 60 minutes a day!\n\nI’m sharing my beginner-friendly guide to help you. It’s free today only (normally $189).\n\nLike + comment \"GUIDE\" &amp; I'll DM it to you.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/wr0a0nlP0y",
+            "url": "https://x.com/hey_liku/status/2136833104392450251"
+          },
+          {
+            "author_id": "1576799735742025728",
+            "created_at": "2026-12-27T14:59:23.000Z",
+            "edit_history_tweet_ids": [
+              "2137201683470192755"
+            ],
+            "id": "2137201683470192755",
+            "public_metrics": {
+              "bookmark_count": 6,
+              "impression_count": 2362,
+              "like_count": 24,
+              "quote_count": 0,
+              "reply_count": 16,
+              "retweet_count": 11
+            },
+            "text": "ChatGPT + laptop + internet connection + 60 minutes a day = $379 a day\n\nI usually charge $89 for this guide, but today it's yours 100% free\n\nLike + comment \"AI\" and I'll send you my exclusive guide for FREE\n\nMust follow me to get the guide in your DMs\n\nFREE for 48 hours only https://t.co/GHYpM9cAED",
+            "url": "https://x.com/ZayvenKnox/status/2137201683470192755"
+          },
+          {
+            "author_id": "1998805643042684928",
+            "created_at": "2026-12-26T02:20:49.000Z",
+            "edit_history_tweet_ids": [
+              "2136648398338228582"
+            ],
+            "id": "2136648398338228582",
+            "public_metrics": {
+              "bookmark_count": 3,
+              "impression_count": 678,
+              "like_count": 41,
+              "quote_count": 0,
+              "reply_count": 16,
+              "retweet_count": 17
+            },
+            "text": "Anyone can earn $5,000/month with an AI side hustle, working 60 minutes a day!\n\nI’m sharing my beginner-friendly guide to help you. It’s free today only (normally $189).\n\nLike + comment \"GUIDE\" &amp; I'll DM it to you.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/TKDAEqOiYg",
+            "url": "https://x.com/Tech_Ehan/status/2136648398338228582"
+          },
+          {
+            "author_id": "1998805643042684928",
+            "created_at": "2026-12-27T05:22:17.000Z",
+            "edit_history_tweet_ids": [
+              "2137056451365593410"
+            ],
+            "id": "2137056451365593410",
+            "public_metrics": {
+              "bookmark_count": 5,
+              "impression_count": 602,
+              "like_count": 22,
+              "quote_count": 0,
+              "reply_count": 5,
+              "retweet_count": 2
+            },
+            "text": "Free AI tools helped me earn $4,800 in 7 days, with zero tech skills.\n\nGet my FREE step-by-step guide on making money with AI, working just 2 hours a day.\n\nLike + comment \"Guide\" and I’ll DM it to you.\n\nMust follow me to get this guide in your DM.\n\nFREE for 48 hours only. https://t.co/ABKTh9ASRO",
+            "url": "https://x.com/Tech_Ehan/status/2137056451365593410"
+          },
+          {
+            "author_id": "1939658959235022848",
+            "created_at": "2026-12-27T08:54:57.000Z",
+            "edit_history_tweet_ids": [
+              "2137109973071167586"
+            ],
+            "id": "2137109973071167586",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 110,
+              "like_count": 5,
+              "quote_count": 0,
+              "reply_count": 2,
+              "retweet_count": 0
+            },
+            "text": "Free AI tools helped me earn $4,800 in 7 days, with zero tech skills.\n\nGet my FREE step-by-step guide on making money with AI, working just 2 hours a day.\n\nLike + comment \"Guide\" and I’ll DM it to you.\n\nMust follow me to get this guide in your DM.\n\nFREE for 48 hours only. https://t.co/IAYXcf91JI",
+            "url": "https://x.com/hey_liku/status/2137109973071167586"
+          },
+          {
+            "author_id": "2038204388531961857",
+            "created_at": "2026-12-29T23:21:36.000Z",
+            "edit_history_tweet_ids": [
+              "2138052847765778441"
+            ],
+            "id": "2138052847765778441",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 1,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "ChatGPT + laptop + internet connection + an hour a day = $750/day\n\nI usually charge $500 for this guide, but today it's absolutely free.\n\nLike + comment 'AI' and I'll send you my step-by-step guide for FREE.\n\nMust follow me to get this guide in DM.\n\nFREE for 48 hours only.",
+            "url": "https://x.com/Golddog9111/status/2138052847765778441"
+          },
+          {
+            "author_id": "2033461253478465536",
+            "created_at": "2026-12-26T09:38:46.000Z",
+            "edit_history_tweet_ids": [
+              "2136758609916895671"
+            ],
+            "id": "2136758609916895671",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 68,
+              "like_count": 2,
+              "quote_count": 0,
+              "reply_count": 2,
+              "retweet_count": 0
+            },
+            "text": "Anyone can earn $5,000/month with an AI side hustle, working 60 minutes a day!\n\nI’m sharing my beginner-friendly guide to help you. It’s free today only (normally $189).\n\nLike + comment \"GUIDE\" &amp; I'll DM it to you.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/G9zNiiNE4x",
+            "url": "https://x.com/Ai_Tanvir_X/status/2136758609916895671"
+          },
+          {
+            "author_id": "1615440945402773505",
+            "created_at": "2026-12-30T21:36:51.000Z",
+            "edit_history_tweet_ids": [
+              "2138388874451685530"
+            ],
+            "id": "2138388874451685530",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 7,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "Here's the blueprint to build an $8,500/mo AI workflow business with Grok Bot, a laptop, and 60 mins a day.\n\nNormally $39–$97, sending the Starter Guide FREE today.\n\nLike + comment \"GROK\" &amp; I'll send it to you FREE.\n\nFollow me to get it in your DMs.\n\nFREE for 48 hours.",
+            "url": "https://x.com/GusGrokAi/status/2138388874451685530"
+          },
+          {
+            "author_id": "1766824400320405504",
+            "created_at": "2026-12-29T11:00:14.000Z",
+            "edit_history_tweet_ids": [
+              "2137866277536624870"
+            ],
+            "id": "2137866277536624870",
+            "public_metrics": {
+              "bookmark_count": 1,
+              "impression_count": 775,
+              "like_count": 1,
+              "quote_count": 0,
+              "reply_count": 1,
+              "retweet_count": 0
+            },
+            "text": "ChatGPT + laptop + internet connection + 60 minutes a day = $379 a day\n\nI usually charge $89 for this guide, but today it's yours 100% free\n\nLike + comment \"AI\" and I'll send you my exclusive guide for FREE\n\nMust follow me to get the guide in your DMs\n\nFREE for 48 hours only https://t.co/AKcce4Ngu5",
+            "url": "https://x.com/sofia3973/status/2137866277536624870"
+          },
+          {
+            "author_id": "323506510",
+            "created_at": "2026-12-28T15:15:07.000Z",
+            "edit_history_tweet_ids": [
+              "2137568030750023998"
+            ],
+            "id": "2137568030750023998",
+            "public_metrics": {
+              "bookmark_count": 115,
+              "impression_count": 35450,
+              "like_count": 323,
+              "quote_count": 2,
+              "reply_count": 377,
+              "retweet_count": 21
+            },
+            "text": "You can earn $12,000 a month using only ChatGPT, a laptop, an internet connection, and 60 mins a day.\n\nI usually charge $73 for this guide, but today it's free.\n\nLike + comment \"AI\" &amp; I'll send you my full guide for FREE.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/pBDab6ZAyQ",
+            "url": "https://x.com/AndrewBolis/status/2137568030750023998"
+          },
+          {
+            "author_id": "2135276557988212736",
+            "created_at": "2026-12-28T06:44:13.000Z",
+            "edit_history_tweet_ids": [
+              "2137438996632604998",
+              "2137439459788439955"
+            ],
+            "id": "2137439459788439955",
+            "public_metrics": {
+              "bookmark_count": 2,
+              "impression_count": 468,
+              "like_count": 4,
+              "quote_count": 0,
+              "reply_count": 3,
+              "retweet_count": 3
+            },
+            "text": "I made $14,200 last month using Claude, a laptop, and 60 mins a day.\n\nNo clients chasing. No team. No burnout.\n\nI documented every step in one guide. Was $129.\n\nToday → 100% FREE for 48 hours.\n\nLike + comment ‘Ai’ and I’ll DM the full playbook.\n\nMust follow me to get the DM.\n\n⚠️ https://t.co/VzWP86czKg",
+            "url": "https://x.com/HeyZayansh/status/2137439459788439955"
+          },
+          {
+            "author_id": "1962607185546145792",
+            "created_at": "2026-12-29T14:40:37.000Z",
+            "edit_history_tweet_ids": [
+              "2137921736486318104"
+            ],
+            "id": "2137921736486318104",
+            "public_metrics": {
+              "bookmark_count": 7,
+              "impression_count": 767,
+              "like_count": 32,
+              "quote_count": 0,
+              "reply_count": 32,
+              "retweet_count": 4
+            },
+            "text": "You can earn $12,000 a month using only ChatGPT, a laptop, an internet connection, and 60 mins a day.\n\nI usually charge $73 for this guide, but today it's free.\n\nLike + comment \"AI\" &amp; I'll send you my full guide for FREE.\n\nMust follow me so I can DM you.\n\nFREE for 48 hours only. https://t.co/0kp9i4sp4R",
+            "url": "https://x.com/WhitmanXAI/status/2137921736486318104"
+          },
+          {
+            "author_id": "2026583706400600067",
+            "created_at": "2026-12-31T09:16:49.000Z",
+            "edit_history_tweet_ids": [
+              "2138565025963102358"
+            ],
+            "id": "2138565025963102358",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 21,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "I might delete this because it’s LOWKEY a money glitch. 👀\n\nTHE AI REELS SIDE HUSTLE 🚀\n\nCreate simple Reels with AI. Post them on Facebook. Potentially earn $20K+! 🤯\n\nNo camera. No editing. No expensive gear.\n\nJust AI + Reels + Facebook.\n\nI’ve made a FREE guide showing you how https://t.co/MtybeLoOLw",
+            "url": "https://x.com/Riyajul_islams/status/2138565025963102358"
+          },
+          {
+            "author_id": "1991453673386573824",
+            "created_at": "2026-12-28T13:54:08.000Z",
+            "edit_history_tweet_ids": [
+              "2137547649536692512"
+            ],
+            "id": "2137547649536692512",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 82,
+              "like_count": 3,
+              "quote_count": 0,
+              "reply_count": 1,
+              "retweet_count": 0
+            },
+            "text": "MarketHQ is live.\n\nIt shows if ChatGPT and Google's AI name your brand when buyers ask, who they name instead, and what to fix.\n\nFree for 7 days, then $99 a month.\n\n2X checks than any tool in the market, action plan, AI Visibility coach etc in build \n\nUse code: LAUNCH30 to get",
+            "url": "https://x.com/manoj_surya_/status/2137547649536692512"
+          },
+          {
+            "author_id": "282528978",
+            "created_at": "2026-12-30T20:00:07.000Z",
+            "edit_history_tweet_ids": [
+              "2138364530484814332"
+            ],
+            "id": "2138364530484814332",
+            "public_metrics": {
+              "bookmark_count": 40,
+              "impression_count": 3798,
+              "like_count": 48,
+              "quote_count": 0,
+              "reply_count": 75,
+              "retweet_count": 5
+            },
+            "text": "I might delete this because it’s LOWKEY a money glitch. 👀\n\nTHE AI REELS SIDE HUSTLE 🚀\n\nCreate simple Reels with AI. Post them on Facebook. Potentially earn $20K+! 🤯\n\nNo camera. No editing. No expensive gear.\n\nJust AI + Reels + Facebook.\n\nI’ve made a FREE guide showing you how https://t.co/cEyUgyzLBs",
+            "url": "https://x.com/AndySkraga/status/2138364530484814332"
+          }
+        ],
+        "includes": {
+          "users": [
+            {
+              "description": "Chiropractic physician and educator in Portland, OR.  Founder of https://t.co/Fs4ZXWZ4aH and NeuroCentric Approach (NCA)®.",
+              "id": "2986058858",
+              "name": "Phillip Snell",
+              "url": "https://t.co/s0rw5di6TW",
+              "username": "drphillipsnell",
+              "verified_type": "blue"
+            },
+            {
+              "description": "AI receptionist + email automation for realtors, property managers and insurance brokers. Calls answered 24/7, emails drafted in your words. Vancouver, BC.",
+              "id": "2097426289770778624",
+              "name": "ProDesk AI",
+              "url": "https://t.co/Xjz6tsYBNC",
+              "username": "GetProDeskAI",
+              "verified_type": "none"
+            },
+            {
+              "description": "Free stats for your bet builder. Corners, cards, shots, refs and match-day cheat sheets for every game we cover. https://t.co/1sCd3DC7PJ \n18+ BeGambleAware",
+              "id": "2083184792602906624",
+              "name": "J’s Footy Accas",
+              "url": "https://t.co/jX2AvOVJvD",
+              "username": "Jfootyalerts",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Skipper Report scores your next 7 fishing days 1 to 10 for your boat and limits. By Jonathan Walsky. YouTube: Skipper Report · IG: skipperreport",
+              "id": "2134069972091441152",
+              "name": "Skipper Report",
+              "url": "https://t.co/HGIxoICgUB",
+              "username": "skipperreport_",
+              "verified_type": "none"
+            },
+            {
+              "description": "Xcode 👨🏼‍💻 | Travel 🧳 | Photography 📷 | Books 📚 \nBuilding 🔨 it is not the hard part, getting users is. @HabitOS_app\n\nhttps://t.co/p4nQEUsNuw",
+              "id": "1897432242273546240",
+              "name": "MarcN",
+              "url": "https://t.co/iOem6mfgeo",
+              "username": "MarcNApps",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Northwoods girl 🌲🦊 cold mornings, hot coffee, a little trouble by the fire. Openly AI-generated. Private sets on Fanvue 👇",
+              "id": "2132012886209724416",
+              "name": "Naomi Whitefox",
+              "url": "https://t.co/L7xfhLpWkO",
+              "username": "whitefox_woman",
+              "verified_type": "none"
+            },
+            {
+              "description": "AI & Web Developer | Tech Creator | AI Trends | Ghostwriter | Collabs: DM. sagorllll56@gmail.com",
+              "id": "2135939880970752000",
+              "name": "Tech-Sindi",
+              "url": "",
+              "username": "TechSindicvr0",
+              "verified_type": "none"
+            },
+            {
+              "description": "AI & Web Developer | Tech Creator | Personal Branding & Ghostwriting | AI Insights & Trends | Collabs: DM Or Email:\ntechehanai@gmail.com",
+              "id": "1998805643042684928",
+              "name": "Ehan",
+              "url": "",
+              "username": "Tech_Ehan",
+              "verified_type": "none"
+            },
+            {
+              "description": "AI Educator. Helping you to your AI, Tech Tools & Digital skills.💬 DM for collaboration",
+              "id": "1939658959235022848",
+              "name": "Liku",
+              "url": "",
+              "username": "hey_liku",
+              "verified_type": "none"
+            },
+            {
+              "description": "Founder of https://t.co/LvcybOr0hQ | AI Growth Strategist 🚀 Scaling AI brands on X through creator-led launches | Collabs: Knoxzayven@gmail.com",
+              "id": "1576799735742025728",
+              "name": "ZAYVEN KNOX",
+              "url": "https://t.co/KpcC37tqhQ",
+              "username": "ZayvenKnox",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Web/app developer and  designer",
+              "id": "2038204388531961857",
+              "name": "Firstpromote",
+              "url": "",
+              "username": "Golddog9111",
+              "verified_type": "none"
+            },
+            {
+              "description": "Tech & AI Content Creator | Sharing free AI resources, websites & digital growth tips | Building smarter workflows with AI | DM for collabs",
+              "id": "2033461253478465536",
+              "name": "AI Tanvir X",
+              "url": "",
+              "username": "Ai_Tanvir_X",
+              "verified_type": "blue"
+            },
+            {
+              "description": "AI & Grok Bot Consultant 📢 10+ Yrs Building Online Businesses With AI 📒 Free Grok Bot Money Guide 👇 ➡️ Follow for daily AI & income workflows",
+              "id": "1615440945402773505",
+              "name": "Gus Grok Consultant",
+              "url": "https://t.co/CFoDtsE5BA",
+              "username": "GusGrokAi",
+              "verified_type": "none"
+            },
+            {
+              "description": "Exploring Al & Tech Insights | Helping brands grow with smart digital marketing 🚀 DM for collaborations 📧 ssssofia4444@gmail.com",
+              "id": "1766824400320405504",
+              "name": "Sofia khatun",
+              "url": "",
+              "username": "sofia3973",
+              "verified_type": "none"
+            },
+            {
+              "description": "AI & Marketing Consultant 📢 Former CMO 📒 Get My Free Guides: https://t.co/UjSQZDlQ3N  📧 biz@abdigital.cc ➡️ Follow for AI & business growth tips",
+              "id": "323506510",
+              "name": "Andrew Bolis",
+              "url": "https://t.co/q58vcup3L8",
+              "username": "AndrewBolis",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Sharing useful AI tools, latest tech updates and interesting discoveries. Follow for more insights into the world of AI and technology!",
+              "id": "2135276557988212736",
+              "name": "Zayansh",
+              "url": "",
+              "username": "HeyZayansh",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Emerging Tech & AI Specialist | Sharing research, tools & trends | Collab: colewhitmanai@gmail.com 📩",
+              "id": "1962607185546145792",
+              "name": "Cole Whitman",
+              "url": "",
+              "username": "WhitmanXAI",
+              "verified_type": "blue"
+            },
+            {
+              "description": "AI Creator | Daily AI tools, No-Code apps & productivity hacks | Exploring tech that saves time & makes money | Open for partnerships",
+              "id": "2026583706400600067",
+              "name": "Riyajul islams",
+              "url": "",
+              "username": "Riyajul_islams",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Founder @Markethqai: For growth-focused B2B companies who want to grow their AI Visibility with a small team or AI Agents. \n\nAuthor. Ultra runner.",
+              "id": "1991453673386573824",
+              "name": "Manoj Surya ⚡ Markethq.ai",
+              "url": "https://t.co/ksHoTbP8nf",
+              "username": "manoj_surya_",
+              "verified_type": "blue"
+            },
+            {
+              "description": "12+ years FB success | 22 years SEO | $1M from Facebook revenue 👉 FREE Facebook PDF ➡️ https://t.co/saxS2GiFsy",
+              "id": "282528978",
+              "name": "Andy Skraga | Make Money On Facebook",
+              "url": "https://t.co/DpWIVRlQJJ",
+              "username": "AndySkraga",
+              "verified_type": "blue"
+            }
+          ]
+        },
+        "meta": {
+          "newest_id": "2138565025963102358",
+          "next_token": "b26v89c19zqg8o3juzrxmrkwwz1h18iy5rhbj9v5ul0n1",
+          "oldest_id": "2136092357573677379",
+          "result_count": 25
+        }
+      }
+    },
+    {
+      "name": "discovery_broad_page2",
+      "response": {
+        "data": [
+          {
+            "author_id": "2040750125983682561",
+            "created_at": "2026-12-24T13:06:11.000Z",
+            "edit_history_tweet_ids": [
+              "2136086031329907124"
+            ],
+            "id": "2136086031329907124",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 20,
+              "like_count": 1,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 1
+            },
+            "text": "Finally registered a Whop for Locked In AI.\n\n0 Users on this so who are interested might take a Christmas bonus plan 🎄\n\nFree for 7 days... https://t.co/LtaMkL78Kn",
+            "url": "https://x.com/Yuvraj_yuzy/status/2136086031329907124"
+          },
+          {
+            "author_id": "2129789058456932352",
+            "created_at": "2026-12-24T13:00:02.000Z",
+            "edit_history_tweet_ids": [
+              "2136084483598381552"
+            ],
+            "id": "2136084483598381552",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 1,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "New year, new goal: stop missing calls 🎄\n\nCentriCall AI answers every call 24/7, Plugs into HubSpot, Salesforce, and your own systems. Live in days, not months.\n\n🎁 Free for 7 days this new year → https://t.co/3502PrKN8T https://t.co/JdPKVxzzDu",
+            "url": "https://x.com/CentriconeTech/status/2136084483598381552"
+          },
+          {
+            "author_id": "2114397316845031424",
+            "created_at": "2026-12-24T13:29:01.000Z",
+            "edit_history_tweet_ids": [
+              "2136091781133656144"
+            ],
+            "id": "2136091781133656144",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 5,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 1,
+              "retweet_count": 0
+            },
+            "text": "SEE A FIRST DRAFT OF YOUR SHOP SITE.\n\nImagine turning a short description of your shop into a website you can review.\n📚 Draft pages, text and a contact form with the AI builder.\n\nTry it free for 7 days. No card needed: https://t.co/hEOEVMBgSU https://t.co/NtDmceSR8C",
+            "url": "https://x.com/EquityEdgeSites/status/2136091781133656144"
+          },
+          {
+            "author_id": "1740663188604190720",
+            "created_at": "2026-12-24T12:47:21.000Z",
+            "edit_history_tweet_ids": [
+              "2136081292269686842"
+            ],
+            "id": "2136081292269686842",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 239,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 1,
+              "retweet_count": 0
+            },
+            "text": "How to get a dating app from 2,100 to $14,000 a month in renewals:\nAn unnamed dating app founder was at 2,100 a month in october. hes at 14,000 now and he was spending 90 a day on Meta.\nhis first ad set had 14 interests and 3 custom audiences. that's a mess.\nhe thought he needed",
+            "url": "https://x.com/acesley040618/status/2136081292269686842"
+          },
+          {
+            "author_id": "2009320756346540032",
+            "created_at": "2026-12-24T12:30:05.000Z",
+            "edit_history_tweet_ids": [
+              "2136076948518387738"
+            ],
+            "id": "2136076948518387738",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 28,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 1,
+              "retweet_count": 0
+            },
+            "text": "Sort your work into three columns. What you love, what you have to do, and what you’d hand off. Pick one task from the third column to try with AI. Keep the final decisions with you.\n\nFor the free playbook, comment WIN on this reel on Instagram @arthi__rajendran. https://t.co/FGcAWt9ryt",
+            "url": "https://x.com/TheArthiAI/status/2136076948518387738"
+          },
+          {
+            "author_id": "2049349714827689984",
+            "created_at": "2026-12-24T13:01:50.000Z",
+            "edit_history_tweet_ids": [
+              "2136084938210357724"
+            ],
+            "id": "2136084938210357724",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 12,
+              "like_count": 0,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "Quoted 23 hours across six jobs. They took 31 and a half.\n\nThat's a made-up landscaper, but plenty of people who quote by feel would see their own numbers in it. At $45 an hour, those 8.5 extra hours are about $380 of work nobody paid for.\n\nHere's the prompt I ran on the six",
+            "url": "https://x.com/byDanielLeverly/status/2136084938210357724"
+          },
+          {
+            "article": {
+              "title": "How to Build a Founder Brand on X That Actually Brings Clients (A 90-Day Field Guide)"
+            },
+            "author_id": "1498946190448402435",
+            "created_at": "2026-12-24T13:01:48.000Z",
+            "edit_history_tweet_ids": [
+              "2136084931667284314"
+            ],
+            "id": "2136084931667284314",
+            "public_metrics": {
+              "bookmark_count": 2,
+              "impression_count": 923,
+              "like_count": 8,
+              "quote_count": 1,
+              "reply_count": 4,
+              "retweet_count": 1
+            },
+            "text": "I have 20k followers on X, and I have still watched my own reach drop whenever I got comfortable with old habits. Here is the exact 90-day system I use to build a founder brand from scratch. https://t.co/ZqfKvtxrGs",
+            "url": "https://x.com/virgojyoti02/status/2136084931667284314"
+          },
+          {
+            "article": {
+              "title": "Why Can’t Your Business Deliver Work Faster Despite Creating It at “Light Speed” with AI?"
+            },
+            "author_id": "1946045871864561664",
+            "created_at": "2026-12-24T12:15:27.000Z",
+            "edit_history_tweet_ids": [
+              "2136073266171437423"
+            ],
+            "id": "2136073266171437423",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 440,
+              "like_count": 2,
+              "quote_count": 0,
+              "reply_count": 2,
+              "retweet_count": 0
+            },
+            "text": "AI has made creating ads faster but launching them slower. \n\nDespite AI, over 6x as many marketing leaders now need 1-2 months to launch a campaign.\n\nIn this article, I explain why this is happening and how to fix it. https://t.co/YncgaLTllj",
+            "url": "https://x.com/VaiEfficialabs/status/2136073266171437423"
+          },
+          {
+            "article": {
+              "title": "Why did my tweet flop? Reviews of my 10 worst X posts"
+            },
+            "author_id": "1820729420585353216",
+            "created_at": "2026-12-24T13:22:29.000Z",
+            "edit_history_tweet_ids": [
+              "2136090135770902629"
+            ],
+            "id": "2136090135770902629",
+            "public_metrics": {
+              "bookmark_count": 0,
+              "impression_count": 135,
+              "like_count": 2,
+              "quote_count": 0,
+              "reply_count": 0,
+              "retweet_count": 0
+            },
+            "text": "My 10 worst X posts got 4,800 views between them.\n\nWhat did the reviews blame, if it wasn't the algorithm? https://t.co/7HGNBgWLK1",
+            "url": "https://x.com/supabird_io/status/2136090135770902629"
+          },
+          {
+            "author_id": "1228674212220395520",
+            "created_at": "2026-12-24T12:17:58.000Z",
+            "edit_history_tweet_ids": [
+              "2136073897170923735"
+            ],
+            "id": "2136073897170923735",
+            "public_metrics": {
+              "bookmark_count": 1,
+              "impression_count": 3409,
+              "like_count": 7,
+              "quote_count": 0,
+              "reply_count": 9,
+              "retweet_count": 0
+            },
+            "text": "HOW TO FIND CLIENTS IN THE AGE OF AI (THE COMPLETE 2026 PLAYBOOK)\n\nMost people trying to get clients in 2026 are running a 2022 playbook—and wondering why their pipeline is dead.\nThey buy a static list of 10,000 leads.\nThey plug it into an AI email blaster.\nThey publish generic",
+            "url": "https://x.com/amitmuflis/status/2136073897170923735"
+          }
+        ],
+        "includes": {
+          "users": [
+            {
+              "description": "Founder - https://t.co/rZMtSnPRgL\n\nX Account  Manager.",
+              "id": "2040750125983682561",
+              "name": "Yuzy",
+              "url": "https://t.co/lTzf2r99yd",
+              "username": "Yuvraj_yuzy",
+              "verified_type": "none"
+            },
+            {
+              "description": "Custom software, cloud, data & AI. Home of CentriCall AI: voice agents that answer, qualify and book calls 24/7.",
+              "id": "2129789058456932352",
+              "name": "Centricone Technologies",
+              "url": "",
+              "username": "CentriconeTech",
+              "verified_type": "none"
+            },
+            {
+              "description": "Run your whole agency from one workspace. AI websites, client portal, proposals & follow-ups. 7-day free trial, plans from $59/mo.",
+              "id": "2114397316845031424",
+              "name": "Equity Edge Digital",
+              "url": "https://t.co/kXLNWQhr32",
+              "username": "EquityEdgeSites",
+              "verified_type": "none"
+            },
+            {
+              "description": "AI ads for web & mobile apps. Creative, tracking & campaigns in your accounts. Start with a free tracking and ads check. https://t.co/W4IwyIo5gg",
+              "id": "1740663188604190720",
+              "name": "Acesley | AI Ads",
+              "url": "https://t.co/iRgG2JIQ8Z",
+              "username": "acesley040618",
+              "verified_type": "blue"
+            },
+            {
+              "description": "I help you make sense of AI. \n📍Chennai, India 🇮🇳 \n✨ 10k+ followers (LinkedIn, Instagram, Medium, YouTube) \n🎤 Speaker | Educator | Creator | Founder",
+              "id": "2009320756346540032",
+              "name": "The Arthi AI Collective",
+              "url": "https://t.co/NdNvLJcPbo",
+              "username": "TheArthiAI",
+              "verified_type": "blue"
+            },
+            {
+              "description": "exploring and building with AI",
+              "id": "2049349714827689984",
+              "name": "Daniel",
+              "url": "https://t.co/ta2rh2e5WT",
+              "username": "byDanielLeverly",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Content Strategist | Executive Ghostwriter for Seed & Series A AI, Tech & FinTech Founders. 11M imp in 6 mo, 7k to 38k organic. X + LinkedIn distribution.",
+              "id": "1498946190448402435",
+              "name": "Jyoti",
+              "url": "https://t.co/J6mKjRkSf5",
+              "username": "virgojyoti02",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Implementing AI in agencies. 25% lower delivery costs, 3x faster workflows in 90 days. Co-founder, EfficiaLabs. Posting about AI implementation",
+              "id": "1946045871864561664",
+              "name": "Vai S. (AI Delivery Systems for Agencies)",
+              "url": "https://t.co/34NAg9a0C3",
+              "username": "VaiEfficialabs",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Created by @hustle_fred to help you grow your personal socials on X, Threads, LinkedIn and Bluesky. Try for free 👉 https://t.co/6ipw24RjBd",
+              "id": "1820729420585353216",
+              "name": "SupaBird",
+              "url": "https://t.co/4I0HkpJ7Az",
+              "username": "supabird_io",
+              "verified_type": "blue"
+            },
+            {
+              "description": "Founder @ AI Career Shield: free AI courses & job tools for people 45+ • I test the latest AI models in ways you can watch • New experiments on GitHub",
+              "id": "1228674212220395520",
+              "name": "Amit Shrivastava",
+              "url": "https://t.co/dgD87o93oR",
+              "username": "amitmuflis",
+              "verified_type": "blue"
+            }
+          ]
+        },
+        "meta": {
+          "newest_id": "2136091781133656144",
+          "next_token": "b26v89c19zqg8o3juzrxmrkbdmp8tb9rc073fq69udlz1",
+          "oldest_id": "2136073266171437423",
+          "result_count": 10
+        }
+      }
+    },
+    {
+      "name": "discovery_broad_page3",
+      "response": {
+        "meta": {
+          "result_count": 0
+        }
+      }
+    }
+  ]
+}
