@@ -1,25 +1,47 @@
 [
  {
-  "post_id": "2136135141387087984",
-  "url": "https://x.com/higgsfield_ai/status/2136135141387087984",
-  "author": "@higgsfield_ai",
-  "author_evidence": "https://higgsfield.ai",
-  "tool": "Higgsfield",
+  "post_id": "2139043981975581057",
+  "url": "https://x.com/FishAudio/status/2139043981975581057",
+  "author": "@FishAudio",
+  "author_evidence": "https://fish.audio/claim/twitter",
+  "tool": "Fish Audio",
   "type": "promo_time_limited",
-  "offer": "Up to 55% off API models, at the lowest prices on the market.",
-  "discount_pct": 55,
+  "offer": "40% off + 3 more months free when you pay annually.",
+  "discount_pct": 40,
   "comment_keyword": null,
-  "posted_at": "2026-12-24T16:21:19.000Z",
-  "deadline": "2027-01-01T23:59:00Z",
-  "deadline_basis": "until January 1",
+  "posted_at": "2027-01-01T17:00:01.000Z",
+  "deadline": "2027-01-15T07:59:59Z",
+  "deadline_basis": "Jan 1–14 (end of day PT)",
   "metrics": {
-   "like_count": 235,
-   "reply_count": 41,
-   "retweet_count": 56,
-   "impression_count": 29286
+   "like_count": 57,
+   "reply_count": 11,
+   "retweet_count": 2,
+   "impression_count": 2457
   },
   "status": "unverified",
-  "first_seen": "2026-12-25"
+  "first_seen": "2027-01-02"
+ },
+ {
+  "post_id": "2139013781112193156",
+  "url": "https://x.com/Kling_ai/status/2139013781112193156",
+  "author": "@Kling_ai",
+  "author_evidence": "https://kling.ai",
+  "tool": "Kling AI",
+  "type": "promo_time_limited",
+  "offer": "Enjoy our limited-time New Year offer on Kling 4.5 Preview 1080p, available across Kling AI web and app!",
+  "discount_pct": null,
+  "comment_keyword": null,
+  "posted_at": "2027-01-01T15:00:01.000Z",
+  "deadline": "2027-01-29T08:00:00Z",
+  "deadline_basis": "Promotion Period (UTC-8): Jan 1, 7:00 – Jan 28, 24:00",
+  "metrics": {
+   "like_count": 1389,
+   "reply_count": 51,
+   "retweet_count": 96,
+   "impression_count": 235043
+  },
+  "status": "unverified",
+  "first_seen": "2027-01-02"
  },
  {
   "post_id": "2135831565741822300",
@@ -42,71 +64,5 @@
   },
   "status": "unverified",
   "first_seen": "2026-12-24"
- },
- {
-  "post_id": "2134061469360963899",
-  "url": "https://x.com/krea_ai/status/2134061469360963899",
-  "author": "@krea_ai",
-  "author_evidence": "http://krea.ai",
-  "tool": "Krea",
-  "type": "promo_time_limited",
-  "offer": "enjoy 70% discount on yearly max plans for a limited time only.",
-  "discount_pct": null,
-  "comment_keyword": null,
-  "posted_at": "2026-12-18T23:01:17.000Z",
-  "deadline": null,
-  "deadline_basis": null,
-  "metrics": {
-   "like_count": 66,
-   "reply_count": 6,
-   "retweet_count": 6,
-   "impression_count": 3969
-  },
-  "status": "unverified",
-  "first_seen": "2026-12-19"
- },
- {
-  "post_id": "2133983780285423931",
-  "url": "https://x.com/pika_labs/status/2133983780285423931",
-  "author": "@pika_labs",
-  "author_evidence": "https://pika.art",
-  "tool": "Pika",
-  "type": "promo_time_limited",
-  "offer": "Up to 66% off during our Holiday Sale.",
-  "discount_pct": 66,
-  "comment_keyword": null,
-  "posted_at": "2026-12-18T17:52:35.000Z",
-  "deadline": null,
-  "deadline_basis": null,
-  "metrics": {
-   "like_count": 72,
-   "reply_count": 14,
-   "retweet_count": 9,
-   "impression_count": 4603
-  },
-  "status": "unverified",
-  "first_seen": "2026-12-19"
- },
- {
-  "post_id": "2133914692888453517",
-  "url": "https://x.com/higgsfield/status/2133914692888453517",
-  "author": "@higgsfield",
-  "author_evidence": "https://higgsfield.ai/s/general-higgsfield-IdlJnW",
-  "tool": "Higgsfield",
-  "type": "promo_time_limited",
-  "offer": "Seedance 2.6 and 2.6 Flash at 50% off are available now on Higgsfield in select regions.",
-  "discount_pct": 50,
-  "comment_keyword": null,
-  "posted_at": "2026-12-18T13:18:03.000Z",
-  "deadline": null,
-  "deadline_basis": null,
-  "metrics": {
-   "like_count": 1158,
-   "reply_count": 115,
-   "retweet_count": 377,
-   "impression_count": 96941
-  },
-  "status": "unverified",
-  "first_seen": "2026-12-19"
  }
 ]
